@@ -1,6 +1,6 @@
 #!/bin/bash
 # Reproduce every number of the paper.   usage:  bash src/run_all.sh [quick]
-# quick: about six minutes on two cores (fewer states, shorter scans; outputs get the suffix _quick)
+# quick: about ten minutes on two cores (fewer states, shorter scans; outputs get the suffix _quick)
 # full : about fifty minutes (formal_functional.py takes about twenty of them)
 set -eo pipefail
 cd "$(dirname "$0")"
