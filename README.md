@@ -9,7 +9,7 @@ Code and stored outputs for the paper
 > Taishi Namba, *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate*, doi:[`<paper concept DOI>`](https://doi.org/<paper concept DOI>).
 
 A Hamiltonian flow with *d* degrees of freedom is observed through an isotropic Gaussian blur of width σ.
-The resolution gap *g* measures how far the coarse-grained entropy production of a state stays below the maximal strain rate of the flow, per unit of resolution.
+The resolution gap *g* measures how far the critical coarse-graining rate *R* of a state (the rate at which the resolution must widen for the coarse-grained entropy not to decrease) stays below the maximal strain rate of the flow, per unit of resolution.
 The paper proves that, when the strain rate is maximal on a flat set of codimension *k*, the smallest gap over all states behaves like 1/√ln(1/σ) for *k* = 1, like 1/√(ln ln(1/σ)) for *k* = 2, and like a constant for *k* ≥ 3, with explicit two-sided constants, and that the total number *d* drops out.
 
 The proofs are analytic and are in the paper. This repository contains
@@ -23,7 +23,7 @@ The proofs are analytic and are in the paper. This repository contains
 
 ```bash
 pip install -r requirements.txt
-bash src/run_all.sh quick   # about six minutes on two cores; outputs in out/ with the suffix _quick
+bash src/run_all.sh quick   # about ten minutes on two cores; outputs in out/ with the suffix _quick
 bash src/run_all.sh         # full run, about fifty minutes
 ```
 
@@ -36,7 +36,7 @@ The GitHub workflow `verify` runs the quick mode.
 
 | Numbers in the paper | Script (output in `out/`) |
 |---|---|
-| Table II and Table V: lower and upper constants and their ratios (0.2500, 0.7071, 0.7887, 0.3873, 1.0908, 0.6708, 2.1479, 0.0520, 1.9486, 0.0693, 2.4743; ratios 2.83, 3.15, 2.82, 3.20, 37.5, 35.7; families of discs and rods) | `lower_table19.py` (uses `lower_table.py`) |
+| Table II and Table III: lower and upper constants and their ratios (0.2500, 0.7071, 0.7887, 0.3873, 1.0908, 0.6708, 2.1479, 0.0520, 1.9486, 0.0693, 2.4743; ratios 2.83, 3.15, 2.82, 3.20, 37.5, 35.7; families of discs and rods) | `lower_table19.py` (uses `lower_table.py`) |
 | Fig. 1 | `fig_laws.py` (constants of Table II) |
 | Explicit bounds at σ = 10⁻²⁰ (0.0197, 0.1474, 0.0260, 1.7751, 0.0427, 1.948634); ranges of σ of the remainder (2.2×10⁻⁶, 1.6×10⁻⁹, 4.7×10⁻¹⁰); C⊥, C_a | `constants_table.py` |
 | Upper bound 1.782/√(ln ln(1/σ) − 2.822), C ∈ [1.781496, 1.781497], C″ ∈ [2.821357, 2.821358] | `cert_mp.py`, `cert_dec.py`, `cert_compare.py` |
