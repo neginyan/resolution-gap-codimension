@@ -1,0 +1,22 @@
+nd3: A = [[0.8, -0.15, -0.15], [-0.15, 0.25, 0.15], [-0.15, 0.15, 0.2]]
+   limits: diagonal (Prop. D1(i)) 2.604473   transverse eigenbasis (Prop. D1(ii)) 2.515241   correlated (Prop. D1(iii)) 2.474321   wrong version 2.648945
+   sigma=0.01   g: diag 2.559222  eigp 2.475203  corr 2.437121  wrong 2.596131   Phibar_1perp/sigma = [-0.0277, -0.0421]
+   sigma=0.001  g: diag 2.599881  eigp 2.511185  corr 2.470559  wrong 2.643567   Phibar_1perp/sigma = [-0.0295, -0.0442]
+   sigma=0.0001 g: diag 2.604013  eigp 2.514835  corr 2.473945  wrong 2.648406   Phibar_1perp/sigma = [-0.0297, -0.0444]
+   sigma=1e-05  g: diag 2.604427  eigp 2.515200  corr 2.474284  wrong 2.648891   Phibar_1perp/sigma = [-0.0297, -0.0444]
+   sigma=1e-06  g: diag 2.604469  eigp 2.515237  corr 2.474317  wrong 2.648939   Phibar_1perp/sigma = [-0.0297, -0.0444]
+   sigma=1e-07  g: diag 2.604473  eigp 2.515241  corr 2.474321  wrong 2.648944   Phibar_1perp/sigma = [-0.0297, -0.0444]
+   C-5: the wrong version (diagonal part of A^-1/2) reaches 2.648945 > tr sqrt(2A) = 2.474321: the claim that it attains tr sqrt(2A) is broken
+   C-6: "the transverse eigenbasis is best" is broken by the correlated form: 2.515241 > 2.474321
+iso3: A = [[0.5, 0.0, 0.0], [0.0, 0.1364, 0.0], [0.0, 0.0, 0.0909]]
+   limits: diagonal (Prop. D1(i)) 1.948634   transverse eigenbasis (Prop. D1(ii)) 1.948634   correlated (Prop. D1(iii)) 1.948634   wrong version 1.948634
+   sigma=0.01   g: diag 1.929362  eigp 1.929362  corr 1.929362  wrong 1.929362   Phibar_1perp/sigma = [0.0, 0.0]
+   sigma=0.001  g: diag 1.946695  eigp 1.946695  corr 1.946695  wrong 1.946695   Phibar_1perp/sigma = [0.0, 0.0]
+   sigma=0.0001 g: diag 1.948440  eigp 1.948440  corr 1.948440  wrong 1.948440   Phibar_1perp/sigma = [0.0, 0.0]
+   sigma=1e-05  g: diag 1.948615  eigp 1.948615  corr 1.948615  wrong 1.948615   Phibar_1perp/sigma = [0.0, 0.0]
+   sigma=1e-06  g: diag 1.948632  eigp 1.948632  corr 1.948632  wrong 1.948632   Phibar_1perp/sigma = [0.0, 0.0]
+   sigma=1e-07  g: diag 1.948634  eigp 1.948634  corr 1.948634  wrong 1.948634   Phibar_1perp/sigma = [0.0, 0.0]
+   (diagonal A: all three forms coincide, 1.948634400578)
+C-3: numerical minimization of F reaches tr sqrt(2A) (largest relative gap 2.2e-14 over 400 random A); perturbations of X* raise F (smallest increase 2.81e-06)
+C-4: tr sqrt(A) <= sqrt(A11) + tr sqrt(A_perp) <= sum sqrt(A_ii) on 5000 random A: smallest relative margin 0.00e+00
+CORRELATED GAUSS TESTS PASS

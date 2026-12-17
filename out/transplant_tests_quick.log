@@ -1,0 +1,23 @@
+T-3  line3 (d = 3, k = 2): largest strain rate on a grid = 1.000000000000 (normal system: 1); the direction along Z0 has strain 1/2
+T-1  closed forms, 40 normal Gaussian states x 4 values of T: largest |g_full - g_lemma| / g_lemma = 3.73e-16
+T-4  g_T - g_N for the first states (must shrink like J_E/J_N):
+     sigma=0.1   T=0.1     g_N=14.864298  g_T=13.583540  g_T - g_N=-1.281e+00  (J_E |1/sigma - g_N| / J_N = 1.739e+00)
+     sigma=0.1   T=1       g_N=14.864298  g_T=14.682050  g_T - g_N=-1.822e-01  (J_E |1/sigma - g_N| / J_N = 1.893e-01)
+     sigma=0.1   T=10      g_N=14.864298  g_T=14.845268  g_T - g_N=-1.903e-02  (J_E |1/sigma - g_N| / J_N = 1.910e-02)
+     sigma=0.1   T=1000    g_N=14.864298  g_T=14.864107  g_T - g_N=-1.912e-04  (J_E |1/sigma - g_N| / J_N = 1.912e-04)
+     sigma=0.3   T=0.1     g_N=3.298154  g_T=3.312981  g_T - g_N=+1.483e-02  (J_E |1/sigma - g_N| / J_N = 2.563e-02)
+     sigma=0.3   T=1       g_N=3.298154  g_T=3.302118  g_T - g_N=+3.964e-03  (J_E |1/sigma - g_N| / J_N = 4.468e-03)
+     sigma=0.3   T=10      g_N=3.298154  g_T=3.298630  g_T - g_N=+4.761e-04  (J_E |1/sigma - g_N| / J_N = 4.826e-04)
+     sigma=0.3   T=1000    g_N=3.298154  g_T=3.298158  g_T - g_N=+4.869e-06  (J_E |1/sigma - g_N| / J_N = 4.869e-06)
+W-1  J_E with (d - k) in place of 2 (d - k): largest relative error 0.025 -> broken
+W-2  sheared Gaussian along E (correlation -0.9): largest relative error 0.240 -> broken
+W-3  coupled potential (V = (2/3) cos q1 (1 + cos q2/2), q2 taken as a direction along Z0): largest relative error 0.099 -> broken
+     separable ridge V = cos q1 + cos q2/2 (not invariant along q2, but V = V_N + V_E): largest relative error 3.5e-16 -> the lemma holds here too
+T-2  sigma=0.3  T=0.5   g (definition, R^6) = 3.2141 +- 0.0047   lemma from R^4 = 3.2246   z = -1.65   (W-1 on the same data: z = -0.6; J_E/J_N = 0.133)
+T-2  sigma=0.1  T=0.05  g (definition, R^6) = 10.8293 +- 0.0403   lemma from R^4 = 10.8409   z = -0.21   (W-1 on the same data: z = -1.5; J_E/J_N = 0.190)
+T-2  sigma=0.3  T=0.05  g (definition, R^6) = 3.3987 +- 0.0048   lemma from R^4 = 3.3923   z = +0.96   (W-1 on the same data: z = -0.8; J_E/J_N = 0.493)
+T-2  sigma=0.1  T=0.05  g (definition, R^6) = 10.6612 +- 0.0314   lemma from R^4 = 10.6804   z = -0.44   (W-1 on the same data: z = -1.6; J_E/J_N = 0.168)
+T-2  sigma=0.3  T=0.05  g (definition, R^6) = 3.3082 +- 0.0032   lemma from R^4 = 3.3118   z = -0.80   (W-1 on the same data: z = +0.2; J_E/J_N = 0.558)
+T-2  sigma=0.1  T=2     g (definition, R^6) = 10.4004 +- 0.0242   lemma from R^4 = 10.3513   z = +1.48   (W-1 on the same data: z = +1.5; J_E/J_N = 0.005)
+largest |z| in T-2: 1.65 (must be < 4)
+TRANSPLANT TESTS PASS

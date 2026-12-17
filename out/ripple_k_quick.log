@@ -1,0 +1,18 @@
+P-1  k = 2, sigma = 1e-20: bound of Proposition D9 1.755188;  this module (exact envelope sum, k-dimensional error constants) 1.731459
+P-1  k = 2, sigma = 1e-60: bound of Proposition D9 1.106205;  this module (exact envelope sum, k-dimensional error constants) 1.100988
+limit function G = 27.151930;  bound at sigma = 1e-3, 1e-5, 1e-7, 1e-9 with scales proportional to sigma: 27.536353 27.155768 27.151968 27.151930
+(ii) isotropic A = I, k = 3: Gaussian constant tr sqrt(2A) = 4.2426;  best ripple bound G = 20.2565 (M = 2, Lambda = 1.169): ratio 4.77
+(i) disc A = diag(1, eps, eps): eps, Gaussian constant, best ripple bound G, ratio, Lambda, (t1, t2, t3)
+   1e-0   4.2426  20.7836  4.899   Lambda 1.167  (10.392, 0.316, 10.075)   G sqrt(ln(1/eps)) = 0.000
+   1e-4   1.4425  2.0846  1.445   Lambda 1.534  (1.042, 0.246, 0.796)   G sqrt(ln(1/eps)) = 6.326
+   1e-8   1.4145  0.6030  0.426   Lambda 3.181  (0.301, 0.197, 0.104)   G sqrt(ln(1/eps)) = 2.588
+   1e-12  1.4142  0.3458  0.245   Lambda 6.003  (0.173, 0.144, 0.029)   G sqrt(ln(1/eps)) = 1.818
+   the bound is below the Gaussian constant for eps <= 1e-08
+(i) rod A = diag(1, eps, 1): eps, Gaussian constant, best ripple bound G, ratio, Lambda, M, (t1, t2, t3)
+   1e-4    2.8426  8.6137  3.030   Lambda 1.218  M   3  (4.307, 0.276, 4.031)   G sqrt(ln ln(1/eps)) = 12.835
+   1e-20   2.8284  4.4023  1.556   Lambda 1.397  M  16  (2.201, 0.368, 1.833)   G sqrt(ln ln(1/eps)) = 8.615
+   1e-60   2.8284  2.9342  1.037   Lambda 1.627  M  49  (1.467, 0.407, 1.060)   G sqrt(ln ln(1/eps)) = 6.514
+   1e-150  2.8284  2.1663  0.766   Lambda 1.899  M 124  (1.083, 0.413, 0.670)   G sqrt(ln ln(1/eps)) = 5.237
+   1e-290  2.8284  1.7916  0.633   Lambda 2.136  M 240  (0.896, 0.407, 0.489)   G sqrt(ln ln(1/eps)) = 4.569
+   the bound is below the Gaussian constant for eps <= 1e-150
+RIPPLE K TESTS PASS

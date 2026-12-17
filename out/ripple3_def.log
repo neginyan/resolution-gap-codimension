@@ -1,0 +1,13 @@
+ripple state in three degrees of freedom on niso3: main term Gamma/(sigma J) from the definition against the bound; wrong versions W-a, W-b, W-c
+  design A, sigma = 0.001: Gamma/(sigma J) = 27.3852 (seeds differ by 0.0845), g = 27.3851;  bound 41.0816 (ratio 0.6666; limit G = 40.7741);  W-a 24.9023  W-b 41.6305  W-c 40.3986;  min rho = 3.7e-07
+  design A, sigma = 0.0001: Gamma/(sigma J) = 27.8569 (seeds differ by 0.0389), g = 27.8569;  bound 40.8048 (ratio 0.6827; limit G = 40.7741);  W-a 24.6550  W-b 41.3528  W-c 40.1212;  min rho = 1.2e-05
+  design D, sigma = 0.001: Gamma/(sigma J) = 71.2722 (seeds differ by 0.5223), g = 71.2723;  bound 84.4648 (ratio 0.8438; limit G = 82.0788);  W-a 49.7887  W-b 85.3356  W-c 84.3666;  min rho = 3.9e-08
+  design D, sigma = 0.0001: Gamma/(sigma J) = 73.8332 (seeds differ by 0.4171), g = 73.8331;  bound 82.3170 (ratio 0.8969; limit G = 82.0788);  W-a 47.7000  W-b 83.1863  W-c 82.2188;  min rho = 1.2e-06
+  design F, sigma = 0.001: Gamma/(sigma J) = 92.3892 (seeds differ by 2.0186), g = 92.3895;  bound 109.8525 (ratio 0.8410; limit G = 102.0888);  W-a 70.6398  W-b 109.7121  W-c 109.8018;  min rho = 6.4e-09
+  design F, sigma = 0.0001: Gamma/(sigma J) = 95.3183 (seeds differ by 0.6408), g = 95.3185;  bound 102.8640 (ratio 0.9266; limit G = 102.0888);  W-a 63.7100  W-b 102.7238  W-c 102.8133;  min rho = 2.0e-07
+  design G, sigma = 0.001: Gamma/(sigma J) = 201.5613 (seeds differ by 0.3041), g = 201.5614;  bound 278.6897 (ratio 0.7232; limit G = 271.8453);  W-a 159.6048  W-b 127.3408  W-c 278.5789;  min rho = 1.1e-08
+  design G, sigma = 0.0001: Gamma/(sigma J) = 238.9184 (seeds differ by 0.5079), g = 238.9184;  bound 272.5286 (ratio 0.8767; limit G = 271.8453);  W-a 153.6443  W-b 121.4314  W-c 272.4178;  min rho = 3.6e-07
+  design H, sigma = 0.001: Gamma/(sigma J) = 17.7899 (seeds differ by 0.0127), g = 17.7893;  bound 46.7080 (ratio 0.3809; limit G = 46.6514);  W-a 46.7080  W-b 46.7058  W-c 13.5295;  min rho = 2.1e-10
+  design H, sigma = 0.0001: Gamma/(sigma J) = 18.2289 (seeds differ by 0.0146), g = 18.2289;  bound 46.6571 (ratio 0.3907; limit G = 46.6514);  W-a 46.6571  W-b 46.6549  W-c 13.4748;  min rho = 5.7e-09
+the bound holds on every row: True;  wrong versions detected (true value above the wrong bound on some row): {'Wa': True, 'Wb': True, 'Wc': True}
+RIPPLE3 DEFINITION TEST PASS

@@ -1,0 +1,6 @@
+sigma=0.01   smallest g over Gaussian states (closed form, minimized) = 1.91718   [8s]
+sigma=0.001  smallest g over Gaussian states (closed form, minimized) = 1.94566   [8s]
+sigma=0.0001 smallest g over Gaussian states (closed form, minimized) = 1.94859   [8s]
+sigma=1e-06  smallest g over Gaussian states (closed form, minimized) = 1.94870   [8s]
+sigma=1e-08  smallest g over Gaussian states (closed form, minimized) = 1.94892   [8s]
+GAUSS MIN DONE

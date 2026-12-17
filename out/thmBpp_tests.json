@@ -1,0 +1,68 @@
+{
+ "soft2": {
+  "pointwise": {
+   "u": [
+    0.0,
+    1.0
+   ],
+   "lam_max": 3.6,
+   "A11": 1.3,
+   "(L): min phi1/((1-eps) x.A x)": 1.0169483988766945,
+   "r": 0.012006503745057687,
+   "r_eps": 0.010530400393442723,
+   "(i): min (1 - d_u psi)": 0.0,
+   "(i): max (1 - d_u psi) (1-eps) r^2 / (c_o phi1)": 0.9623583268170756,
+   "(i): max (1 - d_u psi) / c_s": 0.9905330744647487,
+   "(ii): max psi^2 (1-eps) lam_max / phi1": 0.9800284083856408,
+   "(ii): max psi^2 lam_max / r^2": 0.2918235709965423,
+   "outside: min c_o phi1 / ((1-eps) r^2)": 5.457261523671802,
+   "W-d [wrong]: max psi^2 (1-eps) lam_max / phi1  (u at 35 deg, no tilt)": 1.551228771772908,
+   "W-d: expected lam_max u^T A^-1 u": 1.582059103981139,
+   "W-d: min (1 - d psi)": -0.010773024329214786,
+   "W-e [wrong]: max psi^2 (1-eps) 1.2 lam_max / phi1": 1.176034090062769
+  }
+ },
+ "nd2": {
+  "pointwise": {
+   "u": [
+    -0.9486832980505138,
+    0.31622776601683794
+   ],
+   "lam_max": 1.2000000000000002,
+   "A11": 1.1,
+   "(L): min phi1/((1-eps) x.A x)": 1.0101701417733693,
+   "r": 0.05504818825631803,
+   "r_eps": 0.12309149097933272,
+   "(i): min (1 - d_u psi)": 0.0,
+   "(i): max (1 - d_u psi) (1-eps) r^2 / (c_o phi1)": 0.9630598701928316,
+   "(i): max (1 - d_u psi) / c_s": 0.9905490488181443,
+   "(ii): max psi^2 (1-eps) lam_max / phi1": 0.9803585074621876,
+   "(ii): max psi^2 lam_max / r^2": 0.291811720093115,
+   "outside: min c_o phi1 / ((1-eps) r^2)": 5.16955807470048,
+   "W-d [wrong]: max psi^2 (1-eps) lam_max / phi1  (u at 35 deg, no tilt)": 2.5944651491440136,
+   "W-d: expected lam_max u^T A^-1 u": 2.6449496416858285,
+   "W-d: min (1 - d psi)": -0.11837155785159204,
+   "W-e [wrong]: max psi^2 (1-eps) 1.2 lam_max / phi1": 1.176430208954625
+  }
+ },
+ "states_soft2": {
+  "(i)   E[(1 - d_u psi) st_p^2] / bound": 0.37508253195876046,
+  "(ii)  S_psi / S*_eta  (with 1/lam_max)": 0.5340921381274255,
+  "(iii) m_psi / (r^2 P(ellipsoid) / lam_max)": 0.2855427616259612,
+  "core  sigma^2 E[d_u psi st_p^2]^2 / (8/(1-tau) A_u S_psi ln)": 0.022556201313005064,
+  "W-f [wrong] the same with A_e": 116.17233443971291,
+  "identity of Proposition B16 (states with P > 0.01), |L - R| / (|L| + |R|)": 0.02785938482629166
+ },
+ "states_nd2": {
+  "(i)   E[(1 - d_u psi) st_p^2] / bound": 0.388751790602962,
+  "(ii)  S_psi / S*_eta  (with 1/lam_max)": 0.7270236235912386,
+  "(iii) m_psi / (r^2 P(ellipsoid) / lam_max)": 0.2903124132777497,
+  "core  sigma^2 E[d_u psi st_p^2]^2 / (8/(1-tau) A_u S_psi ln)": 0.030027600615346168,
+  "W-f [wrong] the same with A_e": 0.03468421273800886,
+  "identity of Proposition B16 (states with P > 0.01), |L - R| / (|L| + |R|)": 0.048433067014034444
+ },
+ "W-f broken": {
+  "soft2": true,
+  "nd2": false
+ }
+}

@@ -1,0 +1,4 @@
+ridge (d=2, k=1): 80 mixtures: largest |Rem| / bound (d kept) = 0.0297;  largest |Rem|/Gamma = 0.022;  with d -> k (W-2): 0.0465 -> not broken (the bound is too loose to tell)
+iso2  (d=2, k=2): 80 mixtures: largest |Rem| / bound (d kept) = 0.0003;  largest |Rem|/Gamma = 0.011;  with d -> k (W-2): 0.0003 -> not broken (the bound is too loose to tell)
+control: g of a Gaussian state from the posterior formula 2.372407, closed form 2.373482
+REMAINDER TESTS PASS

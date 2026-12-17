@@ -1,0 +1,47 @@
+five examples of Table II: lower constants with the round weight and with the tilted weight along e_1, upper constants (proved), ratios
+   cos q1 (pendulum)  k=1  lower 0.1768 -> 0.2500  (round weight of the form e.x: 0.1768)   upper 0.7071   ratio 4.00 -> 2.83
+   iso2               k=2  lower 0.1021 -> 0.2500  (round weight of the form e.x: 0.1768)   upper 0.7887   ratio 7.73 -> 3.15
+   V_nd2              k=2  lower 0.1118 -> 0.3708  (round weight of the form e.x: 0.2236)   upper 1.0908   ratio 9.76 -> 2.94
+   iso3               k=3  lower 0.0449 -> 0.0520  (Theorem B1 0.0449, lines along e_1 0.0520;  with the Hardy constant of Lemma A4 (21.904 instead of 25.333): 0.0483, 0.0522, ratio 37.34)   upper 1.9486   ratio 43.37 -> 37.48
+   V_nd3              k=3  lower 0.0401 -> 0.0658  (Theorem B1 0.0401, lines along e_1 0.0658;  with the Hardy constant of Lemma A4 (21.904 instead of 25.333): 0.0431, 0.0660, ratio 37.51)   upper 2.4743   ratio 61.71 -> 37.63
+disc  A = diag(1, eps, eps), one maximum, nu = 1: eps, lower (Theorem B1; lines along e_1), upper (Gaussian; ripple bound), ratio of the best two
+   1e-0    5.30e-01 ; 8.56e-02    4.2426; 20.7836    8
+   1e-2    5.30e-02 ; 7.57e-02    1.6971; 5.6821    22.4
+   1e-4    5.30e-03 ; 7.13e-02    1.4425; 2.0846    20.2
+   1e-8    5.30e-05 ; 6.45e-02    1.4145; 0.6030    9.35
+   1e-12   5.30e-07 ; 5.94e-02    1.4142; 0.3458    5.82
+   1e-20   5.30e-11 ; 5.23e-02    1.4142; 0.2083    3.98
+   1e-60   5.30e-31 ; 3.60e-02    1.4142    39.2
+   1e-150  5.30e-76 ; 2.44e-02    1.4142    58
+   1e-290  5.30e-146 ; 1.80e-02    1.4142    78.7
+rod   A = diag(1, eps, 1)  (soft direction transverse to e_1), one maximum, nu = 1: eps, lower (Theorem B1; lines along e_1), upper (Gaussian; ripple bound), ratio of the best two
+   1e-0    5.30e-01 ; 8.56e-02    4.2426    8
+   1e-2    5.30e-02 ; 8.11e-02    2.9698; 11.9809    36.6
+   1e-4    5.30e-03 ; 8.08e-02    2.8426; 8.6137    35.2
+   1e-8    5.30e-05 ; 8.03e-02    2.8286; 6.3555    35.2
+   1e-12   5.30e-07 ; 7.99e-02    2.8284; 5.4422    35.4
+   1e-20   5.30e-11 ; 7.93e-02    2.8284; 4.4023    35.7
+   1e-60   5.30e-31 ; 7.75e-02    2.8284; 2.9342    36.5
+   1e-150  5.30e-76 ; 7.57e-02    2.8284; 2.1663    28.6
+   1e-290  5.30e-146 ; 7.44e-02    2.8284; 1.7916    24.1
+rod   A = diag(eps, 1, 1)  (soft direction along e_1), one maximum, nu = 1: eps, lower (Theorem B1; lines along e_1), upper (Gaussian; ripple bound), ratio of the best two
+   1e-0    5.30e-01 ; 8.56e-02    4.2426    8
+   1e-2    5.30e-02 ; 8.11e-03    2.9698; 11.9809    56
+   1e-4    5.30e-03 ; 8.08e-04    2.8426; 8.6137    536
+   1e-8    5.30e-05 ; 8.03e-06    2.8286; 6.3555    5.33e+04
+   1e-12   5.30e-07 ; 7.99e-08    2.8284; 5.4422    5.33e+06
+   1e-20   5.30e-11 ; 7.93e-12    2.8284; 4.4023    5.33e+10
+   1e-60   5.30e-31 ; 7.75e-32    2.8284; 2.9342    5.33e+30
+   1e-150  5.30e-76 ; 7.57e-77    2.8284; 2.1663    4.08e+75
+   1e-290  5.30e-146 ; 7.44e-147    2.8284; 1.7916    3.38e+145
+disc  A = diag(eps, eps, 1)  (e_1 is one of the soft directions: along e_1), one maximum, nu = 1: eps, lower (Theorem B1; lines along e_1), upper (Gaussian; ripple bound), ratio of the best two
+   1e-0    5.30e-01 ; 8.56e-02    4.2426; 20.7836    8
+   1e-2    5.30e-02 ; 7.57e-03    1.6971; 5.6821    32
+   1e-4    5.30e-03 ; 7.13e-04    1.4425; 2.0846    272
+   1e-8    5.30e-05 ; 6.45e-06    1.4145; 0.6030    1.14e+04
+   1e-12   5.30e-07 ; 5.94e-08    1.4142; 0.3458    6.52e+05
+   1e-20   5.30e-11 ; 5.23e-12    1.4142; 0.2083    3.93e+09
+   1e-60   5.30e-31 ; 3.60e-32    1.4142    2.67e+30
+   1e-150  5.30e-76 ; 2.44e-77    1.4142    2.67e+75
+   1e-290  5.30e-146 ; 1.80e-147    1.4142    2.67e+145
+LOWER TABLE DONE

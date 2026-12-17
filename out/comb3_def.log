@@ -1,0 +1,15 @@
+potential niso3: A = (1/2) diag(1, 0.8, 0.8), Gaussian constant tr sqrt(2A) = 2.7889
+design (teeth of width 0.1 sigma): ell = 6.930, beta = (2.310, 2.583), n = 1, c_b = 0.0600, gam_0 = 2.837, gam = [5.51, 16.52, 49.56, 148.68, 446.03, 1338.1], w = [1.0, 0.279, 0.078, 0.022, 0.006, 0.002]   [8s]
+formal functional: G = 2.5903  (envelope 1.1941 + transition 0.1012 + strain 1.2950);  min bg = 0.0e+00, lam at the centre = 1.000000;  ratio to the Gaussian constant 0.9288
+   the same teeth without the background (c_b = 0): formal G = 2.8527  (Gaussian constant / sqrt(I(1)) = 2.8323: the teeth of this comb carry I(1) = 0.9695 of the full information)
+   sigma = 0.001, seed 1: g = 2.6408, Gamma/(sigma J) = 2.6412, remainder/Gamma = -1.4e-04, norm - 1 = -1.4e-04, min rho = 5.2e-11   [16 terms, 3000000 samples, 36s]
+   sigma = 0.001, seed 2: g = 2.6424, Gamma/(sigma J) = 2.6429, remainder/Gamma = -1.7e-04, norm - 1 = -2.0e-04, min rho = 5.5e-11   [16 terms, 3000000 samples, 36s]
+sigma = 0.001: g from the definition 2.6416 (difference of the two seeds 0.0016);  formal value 2.5903;  Gaussian states: Proposition D1(iii) 2.7833, numerical optimum over all Gaussians 2.7817;  ratio g/Gaussian = 0.9496
+   sigma = 0.0003, seed 1: g = 2.6143, Gamma/(sigma J) = 2.6144, remainder/Gamma = -2.4e-05, norm - 1 = -3.7e-05, min rho = 3.2e-10   [16 terms, 3000000 samples, 34s]
+   sigma = 0.0003, seed 2: g = 2.6150, Gamma/(sigma J) = 2.6151, remainder/Gamma = -4.4e-05, norm - 1 = -4.7e-05, min rho = 3.3e-10   [16 terms, 3000000 samples, 35s]
+sigma = 0.0003: g from the definition 2.6147 (difference of the two seeds 0.0007);  formal value 2.5903;  Gaussian states: Proposition D1(iii) 2.7872, numerical optimum over all Gaussians 2.7869;  ratio g/Gaussian = 0.9382
+   sigma = 0.0001, seed 1: g = 2.6023, Gamma/(sigma J) = 2.6023, remainder/Gamma = -1.0e-05, norm - 1 = -5.4e-05, min rho = 1.6e-09   [16 terms, 3000000 samples, 35s]
+   sigma = 0.0001, seed 2: g = 2.5964, Gamma/(sigma J) = 2.5965, remainder/Gamma = -3.1e-05, norm - 1 = -1.8e-04, min rho = 1.7e-09   [16 terms, 3000000 samples, 35s]
+sigma = 0.0001: g from the definition 2.5993 (difference of the two seeds 0.0059);  formal value 2.5903;  Gaussian states: Proposition D1(iii) 2.7883, numerical optimum over all Gaussians 2.7883;  ratio g/Gaussian = 0.9322
+the comb state with background is BELOW the best Gaussian state at every sigma tested
+COMB STATE TEST DONE

@@ -1,0 +1,63 @@
+line3: assumption (P): largest c0 min{D, r0}^2 / phi1 = 0.9891;  flat directions: largest (1/C_E)^-1-ratio = 1.0000  (both must be <= 1);  phi_max = 2.000
+ridge: assumption (P): largest c0 min{D, r0}^2 / phi1 = 0.9967;  flat directions: largest (1/C_E)^-1-ratio = 1.0000  (both must be <= 1);  phi_max = 2.000
+line3 (d = 3, k = 2): 150 random mixtures, largest ratios  [4s]
+   identity of Proposition B5 on smooth mixtures, |LHS - RHS| / sum of absolute integrands, largest over 4 states: 1.1e-02, 2.2e-03, 8.1e-04  (samples per component: 4096, 32768, 262144)
+   K1 Tweedie (d)                               0.9186
+   K2 log-Hardy (A_N)                           0.08932
+   K2 mass function m_k                         0.02776
+   K3 Corollary B4 for k (key inequality)       0.01891
+   K4 (bT)                                      0.3077
+   K4 (core)                                    0.04173
+   K4 S_psi/S*                                  0.0492
+   K4 identity, |LHS - RHS| / (|LHS| + |RHS|)_abs 0.3622
+   K4 outer                                     0.06804
+   K4a identity on smooth mixtures (largest sample) 0.0008126
+   K5 B_E/(2 C_E N_Phi)                         0.9166
+   K6 cor8_k/actual                             0.0039
+   K6 thmB_k/actual                             0.001045
+   W4 Tweedie with d -> k  [wrong]              1.59
+   W5 B_E/(0.8 C_E N_Phi)  [wrong]              2.292
+   W6 log-Hardy with A_E  [wrong]               0.3261
+   adversarial Gaussian, thmB  sigma=0.1    largest bound/actual (or LHS/RHS) = 0.0053
+   adversarial Gaussian, cor8  sigma=0.1    largest bound/actual (or LHS/RHS) = 0.0199
+   adversarial Gaussian, key   sigma=0.1    largest bound/actual (or LHS/RHS) = 0.1112
+   adversarial Gaussian, thmB  sigma=0.01   largest bound/actual (or LHS/RHS) = 0.0060
+   adversarial Gaussian, cor8  sigma=0.01   largest bound/actual (or LHS/RHS) = 0.0234
+   adversarial Gaussian, key   sigma=0.01   largest bound/actual (or LHS/RHS) = 0.1058
+   adversarial Gaussian, thmB  sigma=0.001  largest bound/actual (or LHS/RHS) = 0.0062
+   adversarial Gaussian, cor8  sigma=0.001  largest bound/actual (or LHS/RHS) = 0.0224
+   adversarial Gaussian, key   sigma=0.001  largest bound/actual (or LHS/RHS) = 0.1108
+ridge (d = 2, k = 1): 150 random mixtures, largest ratios  [6s]
+   identity of Proposition B5 on smooth mixtures, |LHS - RHS| / sum of absolute integrands, largest over 4 states: 8.6e-03, 1.4e-03, 3.8e-04  (samples per component: 4096, 32768, 262144)
+   K1 Tweedie (d)                               0.9972
+   K2 mass function m_k                         0.02211
+   K2 mass in one dimension                     0.2909
+   K4 (bT)                                      0.291
+   K4 (core)                                    0.03448
+   K4 S_psi/S*                                  0.3425
+   K4 identity, |LHS - RHS| / (|LHS| + |RHS|)_abs 0.9284
+   K4 outer                                     0.2467
+   K4a identity on smooth mixtures (largest sample) 0.0003806
+   K5 B_E/(2 C_E N_Phi)                         0.9997
+   K6 thmB_k/actual                             0.0115
+   W4 Tweedie with d -> k  [wrong]              2.411
+   W5 B_E/(0.8 C_E N_Phi)  [wrong]              2.499
+   adversarial Gaussian, thmB  sigma=0.1    largest bound/actual (or LHS/RHS) = 0.0275
+   adversarial Gaussian, thmB  sigma=0.01   largest bound/actual (or LHS/RHS) = 0.0315
+   adversarial Gaussian, thmB  sigma=0.001  largest bound/actual (or LHS/RHS) = 0.0314
+power checks (the wrong versions must be broken):
+   4. Tweedie step with d replaced by k (d = 3, k = 2): E[g |st_v|^2] / E[k g + ...] = 1.499 -> broken   (correct version, with d: 1.000)
+   5. flat directions: B_E/(2 C_E N_Phi) = 1.000 (sharp), with the constant 0.4 C_E: 2.50 -> broken;   dropping C_E from the final bound changes it by the factor 1 + 2.1e-04 only (not testable for a gap of order one)
+   6. logarithmic Hardy with A_E in place of A_N: ratio 15.47 -> broken   (correct version: 0.0049)
+K-6: two-dimensional test states (d = 2) times a Gaussian factor in (q3, p3); Phi_33 = 1:
+   sigma=0.01   log-envelope state times a wide Gaussian: Gamma/(sigma J) = 1.4775;  Corollary B4 (k = 2, d = 3) = 0.04069;  Theorem B7 (k = 2, d = 3) = 0.01047
+   sigma=0.001  log-envelope state times a wide Gaussian: Gamma/(sigma J) = 1.3305;  Corollary B4 (k = 2, d = 3) = 0.03946;  Theorem B7 (k = 2, d = 3) = 0.01083
+   sigma=0.0001 log-envelope state times a wide Gaussian: Gamma/(sigma J) = 1.2190;  Corollary B4 (k = 2, d = 3) = 0.03710;  Theorem B7 (k = 2, d = 3) = 0.01087
+   sigma=1e-06  log-envelope state times a wide Gaussian: Gamma/(sigma J) = 1.0843;  Corollary B4 (k = 2, d = 3) = 0.03321;  Theorem B7 (k = 2, d = 3) = 0.01080
+   sigma=1e-08  log-envelope state times a wide Gaussian: Gamma/(sigma J) = 1.0044;  Corollary B4 (k = 2, d = 3) = 0.03033;  Theorem B7 (k = 2, d = 3) = 0.01074
+   over all 40 products: largest bound/actual = 0.0306; smallest Gamma/(sigma J) = 1.0044
+K-7: ridge (d = 2, k = 1), ripple states from the definition against Theorem B7 for k = 1:
+   sigma=0.01   smallest Gamma/(sigma J) of the ripple family = 0.9753 (g = 0.9745, Lam = 1.5);  Theorem B7 (k = 1) = 0.03127;  sqrt(c0 nu)/4 / sqrt(ln(1/sigma)) = 0.0789
+   sigma=0.001  smallest Gamma/(sigma J) of the ripple family = 0.7021 (g = 0.7022, Lam = 1.5);  Theorem B7 (k = 1) = 0.03138;  sqrt(c0 nu)/4 / sqrt(ln(1/sigma)) = 0.0644
+   sigma=0.0001 smallest Gamma/(sigma J) of the ripple family = 0.4617 (g = 0.4617, Lam = 2.5);  Theorem B7 (k = 1) = 0.03035;  sqrt(c0 nu)/4 / sqrt(ln(1/sigma)) = 0.0558
+CODIM TESTS PASS

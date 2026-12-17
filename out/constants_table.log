@@ -1,0 +1,22 @@
+constants (Lemmas F5, F6):
+   pend2  d=2 k=1  c0=0.4597 r0=1 nu=1 phi_max=2 delta2=1.0000 G3=1.0000 M4=1.0000  C_perp=1.0 C_a=12.2 C_E=1
+   line3  d=3 k=2  c0=0.1500 r0=1 nu=1 phi_max=2 delta2=0.6667 G3=1.3333 M4=2.0000  C_perp=432.7 C_a=414.1 C_E=1
+   iso2   d=2 k=2  c0=0.1500 r0=1 nu=1 phi_max=2 delta2=0.6667 G3=1.3333 M4=2.0000  C_perp=432.7 C_a=414.1 C_E=0
+   iso3   d=3 k=3  c0=0.0820 r0=1 nu=1 phi_max=2 delta2=0.7273 G3=1.4545 M4=2.3636  C_perp=786.0 C_a=774.8 C_E=0
+Theorem C5 (remainder <= delta Gamma), with delta <= 1/4:
+   pend2  sigma <= 2.18e-06   (with constants from a grid search instead: d = 2 example 2.5e-10, d = 3 example 5.7e-11)
+   line3  sigma <= 1.58e-09   (with constants from a grid search instead: d = 2 example 2.5e-10, d = 3 example 5.7e-11)
+   iso2   sigma <= 1.58e-09   (with constants from a grid search instead: d = 2 example 2.5e-10, d = 3 example 5.7e-11)
+   iso3   sigma <= 4.74e-10   (with constants from a grid search instead: d = 2 example 2.5e-10, d = 3 example 5.7e-11)
+lower bounds of g (main term times (1 - delta); explicit) and upper bounds, at sample sigma:
+   sigma=1e-12   k=1 (V = cos q1, d=2): 0.0233 <= inf g <= 0.1973   k=2 (line3): 0.0316 <= inf g <= --   k=3 (iso3): 0.0421 <= inf g <= 1.94863   (delta: 2.5e-04, 7.3e-03, 1.2e-02)
+   sigma=1e-20   k=1 (V = cos q1, d=2): 0.0197 <= inf g <= 0.1474   k=2 (line3): 0.0260 <= inf g <= 1.7751   k=3 (iso3): 0.0427 <= inf g <= 1.94863   (delta: 3.4e-08, 1.0e-06, 1.6e-06)
+   sigma=1e-30   k=1 (V = cos q1, d=2): 0.0169 <= inf g <= 0.1183   k=2 (line3): 0.0219 <= inf g <= 1.4990   k=3 (iso3): 0.0427 <= inf g <= 1.94863   (delta: 4.4e-13, 1.4e-11, 1.9e-11)
+   sigma=1e-60   k=1 (V = cos q1, d=2): 0.0126 <= inf g <= 0.0823   k=2 (line3): 0.0203 <= inf g <= 1.2278   k=3 (iso3): 0.0427 <= inf g <= 1.94863   (delta: 7.0e-28, 2.0e-26, 2.7e-26)
+asymptotic constants (limits of the main-term bounds; c0 may be taken as the local value at the top):
+   pend2  k=1  law 1/sqrt(ln(1/sigma))       0.1768 <= liminf ... limsup <= 0.7071   (ratio 4.0)
+   line3  k=2  law 1/sqrt(ln ln(1/sigma))    0.1021 <= liminf ... limsup <= 0.7887   (ratio 7.7)
+   iso3   k=3  law constant                  0.0449 <= liminf ... limsup <= 1.9486   (ratio 43.4)
+   (k = 1: the one-degree-of-freedom paper gives sqrt(nu c4)/8 = 0.1250 below and sqrt(c4/2) = 0.7071 above for the pendulum, c4 = 1; ratio 5.66)
+   (k = 3: lattice of maxima, Hardy constant H = (4/(k-2)^2)(1 + 2/(alpha rho^2)) with rho = d0/4 = pi/2; a single maximum would give H = 2/(k-2)^2)
+CONSTANTS TABLE DONE

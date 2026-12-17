@@ -1,0 +1,13 @@
+nd2: A = [[1.1, -0.3], [-0.3, 0.3]], eigenvalues [0.2, 1.2];  tr sqrt(A/2) = 1.090824;  best diagonal majorant diag[1.488, 0.532] gives sqrt(a1/2)+sqrt(a2/2) = 1.378286;  (Q_A) holds for all q (r_Q = infinity)
+   (Q_A) on a grid of [-pi,pi]^2: largest Phi_11 - q^T A q = 0.00e+00 (<= 0)
+R-1 sigma=0.01: admissible True, blurred density vs closed form: largest relative difference 6.6e-13 (eps/epsbar <= 0.995);  R-4 wave number along e1 (the diagonal formula): 5.3e-03
+R-1 sigma=0.001: admissible True, blurred density vs closed form: largest relative difference 4.3e-12 (eps/epsbar <= 0.999);  R-4 wave number along e1 (the diagonal formula): 1.7e-03
+R-2 sigma=0.01: from the definition Gamma/(sigma J) = 6.7070 (g = 6.7073, remainder/Gamma = 3.3e-05, norm-1 = 1.1e-03) [2s];  phase-averaged formulas 6.7058;  bound 11.5938 (t1 0.9981, t2 1.5896, t3 9.0060)
+R-3 the bound of Theorem D15 (zeta = 1) times sqrt(Lambda), rotated band (constant tr sqrt(A/2) = 1.0908) and diagonal band with the best diagonal majorant (1.3783):
+   sigma=1e-20  Lambda 1.085 / 1.021   sqrt(Lambda) F: rotated 2.4353 (= 2.2325 x tr sqrt(A/2))   diagonal 3.1056 (= 2.2532 x its S)   F_rot/F_diag = 0.7605
+   sigma=1e-50  Lambda 2.046 / 1.981   sqrt(Lambda) F: rotated 2.2627 (= 2.0743 x tr sqrt(A/2))   diagonal 2.8656 (= 2.0791 x its S)   F_rot/F_diag = 0.7771
+   sigma=1e-100  Lambda 2.751 / 2.687   sqrt(Lambda) F: rotated 2.2204 (= 2.0356 x tr sqrt(A/2))   diagonal 2.8082 (= 2.0374 x its S)   F_rot/F_diag = 0.7814
+   sigma=1e-150  Lambda 3.161 / 3.096   sqrt(Lambda) F: rotated 2.2074 (= 2.0236 x tr sqrt(A/2))   diagonal 2.7906 (= 2.0247 x its S)   F_rot/F_diag = 0.7829
+   the leading constants are in the ratio tr sqrt(A/2) / S_best = 0.7914
+control: diagonal example iso2 at sigma = 1e-20: bound of Proposition D9 1.7551882973, this module with the same error constants 1.7551882973
+ROTATED BAND TESTS PASS

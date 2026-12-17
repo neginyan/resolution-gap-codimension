@@ -1,0 +1,10 @@
+A-1  rotated d = 3 example (angle 0.60): A_perp = [[0.1219, 0.0212], [0.0212, 0.1054]]
+     limit, standard basis: sqrt(2 A11) + sum sqrt(2 diag A_perp) = 1.952836;  eigenbasis: sqrt(2 A11) + tr sqrt(2 A_perp) = 1.948634
+     sigma=0.01   g (standard basis) = 1.933492   g (eigenbasis of A_perp) = 1.929362
+     sigma=0.001  g (standard basis) = 1.950889   g (eigenbasis of A_perp) = 1.946695
+     sigma=0.0001 g (standard basis) = 1.952641   g (eigenbasis of A_perp) = 1.948440
+     sigma=1e-05  g (standard basis) = 1.952816   g (eigenbasis of A_perp) = 1.948615
+     sigma=1e-06  g (standard basis) = 1.952834   g (eigenbasis of A_perp) = 1.948632
+A-3  the claim "the standard basis is best" is broken: 1.952836 > 1.948634
+A-2  Schur-Horn: smallest sum sqrt(diag) - sum sqrt(eig) over 8000 random cases = 2.97e-07 (must be >= 0)
+BASIS TESTS PASS

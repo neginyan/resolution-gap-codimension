@@ -1,0 +1,32 @@
+P-2  constant modulation depth, k = 3, a = 1.00, Lambda = 1.0: numerical 9.37176, harmonic oscillator 9.37180
+P-2  constant modulation depth, k = 2, a = 0.50, Lambda = 2.0: numerical 5.34039, harmonic oscillator 5.34040
+P-2  axisymmetric grid, A = diag(1, 1, 1/4), Lambda = 1: numerical 7.80568, harmonic oscillator 7.80983
+     isotropic Gaussian band, Lambda = 1, Xi = 1.5: radial grid 38.5796, axisymmetric grid 38.5403
+P-3  two dimensions, A = a I with a = 1/2 (Gaussian constant 2.0000): optimized G for growing domains
+     R = 100     G = 2.5801   (Lambda 1.062, Xi 6.993, p 3.15)   G sqrt(ln ln R) = 3.188
+     R = 1e+06   G = 1.6811   (Lambda 1.340, Xi 4.440, p 2.27)   G sqrt(ln ln R) = 2.724
+P-4  k = 3, a = 1, Lambda = 1.2, Gaussian band: G = 39.4102;  with the amplitude 1.5 epsbar (violates positivity): 17.2026
+(ii) isotropic A = I, k = 3: Gaussian constant 4.2426;  single harmonic: optimum G = 7.4832 (Lambda 0.941, Xi 9.427, p 5.35; Gaussian band p = 1: 9.6991): ratio 1.764
+     single harmonic, profile as a free function (10 knots, Powell): G = 7.4348 (Lambda 0.941): ratio 1.752
+     checks of the comb tables: I(1) and c_slow against the two limits
+        ell =  2.5: I(1) = 0.02286;  at lam = 0.50: I = 0.00574 (single harmonic 0.00574, separated teeth 0.501),  c_slow = 0.0036 (single harmonic 0.00362, separated teeth 4.000)
+        ell =  6.0: I(1) = 0.92528;  at lam = 0.50: I = 0.19683 (single harmonic 0.20286, separated teeth 0.501),  c_slow = 0.7599 (single harmonic 0.90314, separated teeth 4.000)
+        ell = 14.0: I(1) = 1.00000;  at lam = 0.50: I = 0.28367 (single harmonic 0.11641, separated teeth 0.501),  c_slow = 2.0749 (single harmonic 5.44863, separated teeth 4.000)
+        ell = 40.0: I(1) = 1.00000;  at lam = 0.50: I = 0.37381 (single harmonic 0.02125, separated teeth 0.501),  c_slow = 3.1144 (single harmonic 24.70141, separated teeth 4.000)
+        teeth everywhere (lam = 1), ell = 8: numerical 4.24931, tr sqrt(2A)/sqrt(I(1)) = 4.24932
+     combs with a background, A = I, k = 3 (Gaussian constant 4.2426): ell, optimum G, ratio, (Xi, p, lam_max), value with teeth everywhere
+          4.0  5.0301  1.1856   (6.24, 5.61, 1.0000)   6.3160
+          6.0  3.7915  0.8937   (5.52, 3.80, 1.0000)   4.4106
+         10.0  3.9225  0.9245   (6.39, 3.29, 1.0000)   4.2427
+        smallest: G = 3.7915 at ell = 6.0: 10.6% below the Gaussian constant
+(i) disc, A = diag(1, eps, eps): eps, Gaussian constant | single harmonic: G, ratio, (Lambda, Xi_rho, Xi_z, p) | comb: G, ratio, (ell, Xi_rho, Xi_z, p)
+     1e-0   4.2426 | 7.4583  1.758  (0.942, 9.29, 9.55, 5.43) | 3.7611  0.887  (6.53, 5.63, 5.67, 3.68)
+     1e-2   1.6971 | 2.2057  1.300  (1.115, 237, 3.63, 3.03) | 1.2636  0.745  (5.51, 119, 2.68, 2.36)
+     1e-4   1.4425 | 1.0123  0.702  (1.689, 8.74e+03, 1.85, 1.78) | 0.7083  0.491  (4.24, 4.94e+03, 1.43, 1.52)
+     the single harmonic is below the Gaussian constant for eps <= 1e-04;  the comb is below it for every eps of the table: True
+(i) rod, A = diag(1, eps, 1): eps, Gaussian constant | single harmonic: G, ratio, (Lambda, Xi_rho, Xi_z, p) | comb: G, ratio, (ell, Xi_rho, Xi_z, p)
+     1e-0   4.2426 | 7.4583  1.758  (0.942, 9.29, 9.55, 5.43) | 3.7611  0.887  (6.53, 5.63, 5.67, 3.68)
+     1e-2   2.9698 | 4.4503  1.498  (1.014, 6.01, 478, 3.98) | 2.3955  0.807  (5.94, 3.85, 238, 2.82)
+     1e-4   2.8426 | 3.4847  1.226  (1.106, 4.71, 3.81e+04, 3.18) | 2.0028  0.705  (5.44, 2.97, 3.33e+04, 2.27)
+     the single harmonic is below the Gaussian constant for eps <= none in the range;  the comb is below it for every eps of the table: True
+FORMAL FUNCTIONAL TESTS PASS

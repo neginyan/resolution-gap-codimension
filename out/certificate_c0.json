@@ -1,0 +1,27 @@
+{
+ "selftest": 1.1368683772161603e-13,
+ "d2": {
+  "c0": 0.15,
+  "ok": true,
+  "boxes": 188,
+  "deepest_level": 6
+ },
+ "d3": {
+  "c0": 0.082,
+  "ok": true,
+  "boxes": 1216,
+  "deepest_level": 5
+ },
+ "power_d2": {
+  "c0": 0.1535,
+  "certified": false
+ },
+ "power_d3": {
+  "c0": 0.0838,
+  "certified": false
+ },
+ "W5": {
+  "d2": 0.1532325647106201,
+  "d3": 0.0835813989330655
+ }
+}

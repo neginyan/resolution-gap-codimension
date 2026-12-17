@@ -1,0 +1,12 @@
+nd2: lambda_min(A) = 0.2000;  min phi_1(q)/|q|^2 on spheres of radius 0.1, 0.03, 0.01, 0.003: 0.1995 0.2000 0.2000 0.2000;  min phi_1 at distance >= 0.5 from 2 pi Z^d: 0.0484
+nd3: lambda_min(A) = 0.0724;  min phi_1(q)/|q|^2 on spheres of radius 0.1, 0.03, 0.01, 0.003: 0.0724 0.0725 0.0725 0.0725;  min phi_1 at distance >= 0.5 from 2 pi Z^d: 0.0244
+iso2: lambda_min(A) = 0.1667;  min phi_1(q)/|q|^2 on spheres of radius 0.1, 0.03, 0.01, 0.003: 0.1665 0.1667 0.1667 0.1667;  min phi_1 at distance >= 0.5 from 2 pi Z^d: 0.0412
+iso3: lambda_min(A) = 0.0909;  min phi_1(q)/|q|^2 on spheres of radius 0.1, 0.03, 0.01, 0.003: 0.0908 0.0909 0.0909 0.0909;  min phi_1 at distance >= 0.5 from 2 pi Z^d: 0.0332
+
+normal system   k  law                       lower  upper (coordinate-free; earlier forms)   ratio
+pend2 (d=2)     1  1/sqrt(ln(1/sigma))      0.1768    0.7071  (-)  4.00
+iso2 / line3    2  1/sqrt(ln ln(1/sigma))   0.1021    0.7887  (diagonal_majorant 0.7887)  7.73   (earlier: 7.73)
+nd2 (new)       2  1/sqrt(ln ln(1/sigma))   0.1118    1.0908  (diagonal_majorant 1.3783)  9.76   (earlier: 12.33)
+iso3            3  constant                 0.0449    1.9486  (e1_and_transverse 1.9486, diagonal_majorant 1.9486)  43.37   (earlier: 43.37, 43.37)
+nd3 (new)       3  constant                 0.0401    2.4743  (e1_and_transverse 2.5152, diagonal_majorant 2.6045)  61.71   (earlier: 62.73, 64.96)
+LIMITS TABLE DONE

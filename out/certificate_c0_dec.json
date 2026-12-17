@@ -1,0 +1,22 @@
+{
+ "d2": {
+  "c0": "0.150",
+  "ok": true,
+  "boxes": 228,
+  "deepest": 6
+ },
+ "d3": {
+  "c0": "0.082",
+  "ok": true,
+  "boxes": 1216,
+  "deepest": 5
+ },
+ "power_d2": {
+  "c0": "0.1535",
+  "certified": false
+ },
+ "power_d3": {
+  "c0": "0.0838",
+  "certified": false
+ }
+}

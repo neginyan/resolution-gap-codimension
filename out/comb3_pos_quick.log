@@ -1,0 +1,63 @@
+design of comb3_def.py (niso3): ell = 6.9297, beta = (2.310, 2.583), teeth of width 0.1 sigma, c_b = 0.0600;  Gaussian constant tr sqrt(2A) = 2.7889
+   P-d  truncated comb before the blur, M =  8: min c_M = -2.7520  (a signed function: the truncated state is not a probability density)
+   P-d  truncated comb before the blur, M = 16: min c_M = -1.9341  (a signed function: the truncated state is not a probability density)
+   P-d  truncated comb before the blur, M = 32: min c_M = -0.0487  (a signed function: the truncated state is not a probability density)
+   P-d  untruncated comb (sum of Gaussian teeth): min c = 1.13e-259 >= 0, mean over a period 1.000000000000
+P-b  blurred comb c_theta (variance tau^2 + theta): sup |c_theta - its Fourier sum up to M| against the bound T_0
+   sigma = 0.001, theta = 0.999783, c_min = 0.01442;  M = 1: sup difference 4.305e-01, bound T_0 = 4.305e-01 (ratio 1.000)
+   sigma = 0.001, theta = 0.999783, c_min = 0.01442;  M = 2: sup difference 5.039e-02, bound T_0 = 5.039e-02 (ratio 1.000)
+   sigma = 0.001, theta = 0.999783, c_min = 0.01442;  M = 3: sup difference 2.674e-03, bound T_0 = 2.674e-03 (ratio 1.000)
+   sigma = 0.001, theta = 0.999783, c_min = 0.01442;  M = 4: sup difference 6.293e-05, bound T_0 = 6.293e-05 (ratio 1.000)
+   sigma = 0.001, theta = 0.999783, c_min = 0.01442;  M = 8: sup difference 7.550e-15, bound T_0 = 5.008e-15 (ratio 1.508)
+   sigma = 0.0003, theta = 0.999935, c_min = 0.01443;  M = 1: sup difference 4.304e-01, bound T_0 = 4.304e-01 (ratio 1.000)
+   sigma = 0.0003, theta = 0.999935, c_min = 0.01443;  M = 2: sup difference 5.036e-02, bound T_0 = 5.036e-02 (ratio 1.000)
+   sigma = 0.0003, theta = 0.999935, c_min = 0.01443;  M = 3: sup difference 2.671e-03, bound T_0 = 2.671e-03 (ratio 1.000)
+   sigma = 0.0003, theta = 0.999935, c_min = 0.01443;  M = 4: sup difference 6.284e-05, bound T_0 = 6.284e-05 (ratio 1.000)
+   sigma = 0.0003, theta = 0.999935, c_min = 0.01443;  M = 8: sup difference 7.550e-15, bound T_0 = 4.982e-15 (ratio 1.515)
+   sigma = 0.0001, theta = 0.999978, c_min = 0.01443;  M = 1: sup difference 4.304e-01, bound T_0 = 4.304e-01 (ratio 1.000)
+   sigma = 0.0001, theta = 0.999978, c_min = 0.01443;  M = 2: sup difference 5.035e-02, bound T_0 = 5.035e-02 (ratio 1.000)
+   sigma = 0.0001, theta = 0.999978, c_min = 0.01443;  M = 3: sup difference 2.670e-03, bound T_0 = 2.670e-03 (ratio 1.000)
+   sigma = 0.0001, theta = 0.999978, c_min = 0.01443;  M = 4: sup difference 6.281e-05, bound T_0 = 6.281e-05 (ratio 1.000)
+   sigma = 0.0001, theta = 0.999978, c_min = 0.01443;  M = 8: sup difference 7.550e-15, bound T_0 = 4.975e-15 (ratio 1.517)
+P-b2 Jacobi triple product: c_theta = prod_m (1 - q^2m)(1 + 2 q^(2m-1) cos(kap u) + q^(4m-2)),  q = exp(-kap^2 (tau^2+theta)/2)
+   ell = 6.9297, tau^2 + theta = 1.009783: minimum of c_theta at u = 3.4648 (ell/2 = 3.4648), c_min = 0.0144182 >= 2 ell gamma(ell/2) = 0.0144182;  |product - sum of teeth| <= 1.0e-14
+   ell = 2.0000, tau^2 + theta = 1.009783: minimum of c_theta at u = 1.0000 (ell/2 = 1.0000), c_min = 0.986294 >= 2 ell gamma(ell/2) = 0.96786;  |product - sum of teeth| <= 8.9e-16
+   ell = 1.0000, tau^2 + theta = 1.009783: minimum of c_theta at u = 0.5000 (ell/2 = 0.5000), c_min = 1 >= 2 ell gamma(ell/2) = 0.701561;  |product - sum of teeth| <= 4.4e-16
+truncation table (same nodes for every M):
+   sigma = 0.001, M =  2: g = 2.585130510742, J = 0.055999759712, Gamma = 0.000144816262, Rem = 4.957e-08, Z = 0.029030570546712   [2s]
+   sigma = 0.001, M =  3: g = 2.642596866499, J = 0.053816181915, Gamma = 0.000142263220, Rem = 4.875e-08, Z = 0.029030570546712   [3s]
+   sigma = 0.001, M =  4: g = 2.643422676516, J = 0.053797872554, Gamma = 0.000142259332, Rem = 4.882e-08, Z = 0.029030570546712   [3s]
+   sigma = 0.001, M =  5: g = 2.643418956112, J = 0.053797848640, Gamma = 0.000142259068, Rem = 4.882e-08, Z = 0.029030570546712   [3s]
+   sigma = 0.001, M =  8: g = 2.643419069083, J = 0.053797845736, Gamma = 0.000142259066, Rem = 4.882e-08, Z = 0.029030570546712   [3s]
+   sigma = 0.001, M = 16: g = 2.643419069083, J = 0.053797845736, Gamma = 0.000142259066, Rem = 4.882e-08, Z = 0.029030570546712   [5s]
+   sigma = 0.001, M = 32: g = 2.643419069083, J = 0.053797845736, Gamma = 0.000142259066, Rem = 4.882e-08, Z = 0.029030570546712   [9s]
+   sigma = 0.001: |g_M - g_32| = M = 2: 5.8e-02, M = 3: 8.2e-04, M = 4: 3.6e-06, M = 5: 1.1e-07, M = 8: 4.4e-16, M = 16: 0.0e+00, M = 32: 0.0e+00
+      Lemma G1, M =  2: theta = 0.999783, c_min = 0.01442, T_0 = 5.04e-02 (c_min/2 = 7.21e-03), T_1 = 1.40e-01;  beta_J = 9.6e+00 (J_M = 0.0560), |Gamma - Gamma_M| <= 4.4e+01, |Rem - Rem_M| <= 5.0e+01;  |g - g_M| <= inf [T_0 >= c_min/2]  (observed |g_M - g_32| = 5.8e-02)
+      Lemma G1, M =  3: theta = 0.999783, c_min = 0.01442, T_0 = 2.67e-03 (c_min/2 = 7.21e-03), T_1 = 9.75e-03;  beta_J = 1.4e+00 (J_M = 0.0538), |Gamma - Gamma_M| <= 6.4e+00, |Rem - Rem_M| <= 6.9e+00;  |g - g_M| <= inf [J_M <= beta_J]  (observed |g_M - g_32| = 8.2e-04)
+      Lemma G1, M =  4: theta = 0.999783, c_min = 0.01442, T_0 = 6.29e-05 (c_min/2 = 7.21e-03), T_1 = 2.86e-04;  beta_J = 3.0e-03 (J_M = 0.0538), |Gamma - Gamma_M| <= 1.4e-02, |Rem - Rem_M| <= 8.7e-03;  |g - g_M| <= 4.5e+02  (observed |g_M - g_32| = 3.6e-06)
+      Lemma G1, M =  5: theta = 0.999783, c_min = 0.01442, T_0 = 6.51e-07 (c_min/2 = 7.21e-03), T_1 = 3.54e-06;  beta_J = 3.0e-05 (J_M = 0.0538), |Gamma - Gamma_M| <= 1.4e-04, |Rem - Rem_M| <= 7.4e-05;  |g - g_M| <= 4.0e+00  (observed |g_M - g_32| = 1.1e-07)
+      Lemma G1, M =  8: theta = 0.999783, c_min = 0.01442, T_0 = 5.01e-15 (c_min/2 = 7.21e-03), T_1 = 4.09e-14;  beta_J = 3.4e-13 (J_M = 0.0538), |Gamma - Gamma_M| <= 1.6e-12, |Rem - Rem_M| <= 8.4e-13;  |g - g_M| <= 4.5e-08  (observed |g_M - g_32| = 4.4e-16)
+      Lemma G1, M = 16: theta = 0.999783, c_min = 0.01442, T_0 = 1.60e-52 (c_min/2 = 7.21e-03), T_1 = 2.47e-51;  beta_J = 2.0e-50 (J_M = 0.0538), |Gamma - Gamma_M| <= 9.1e-50, |Rem - Rem_M| <= 5.1e-50;  |g - g_M| <= 2.6e-45  (observed |g_M - g_32| = 0.0e+00)
+      Lemma G1, M = 32: theta = 0.999783, c_min = 0.01442, T_0 = 9.80e-197 (c_min/2 = 7.21e-03), T_1 = 2.93e-195;  beta_J = 2.3e-194 (J_M = 0.0538), |Gamma - Gamma_M| <= 1.1e-193, |Rem - Rem_M| <= 6.2e-194;  |g - g_M| <= 3.1e-189  (observed |g_M - g_32| = 0.0e+00)
+   sigma = 0.0001, M =  2: g = 2.551079470662, J = 0.055161339502, Gamma = 0.000014072404, Rem = 3.084e-10, Z = 0.000918027247018   [2s]
+   sigma = 0.0001, M =  3: g = 2.603231034970, J = 0.053108659951, Gamma = 0.000013825639, Rem = 2.276e-10, Z = 0.000918027247018   [2s]
+   sigma = 0.0001, M =  4: g = 2.604453614583, J = 0.053083229265, Gamma = 0.000013825509, Rem = 2.278e-10, Z = 0.000918027247018   [3s]
+   sigma = 0.0001, M =  5: g = 2.604436291956, J = 0.053083537007, Gamma = 0.000013825497, Rem = 2.278e-10, Z = 0.000918027247018   [3s]
+   sigma = 0.0001, M =  8: g = 2.604436526928, J = 0.053083532357, Gamma = 0.000013825497, Rem = 2.278e-10, Z = 0.000918027247018   [3s]
+   sigma = 0.0001, M = 16: g = 2.604436526928, J = 0.053083532357, Gamma = 0.000013825497, Rem = 2.278e-10, Z = 0.000918027247018   [4s]
+   sigma = 0.0001, M = 32: g = 2.604436526928, J = 0.053083532357, Gamma = 0.000013825497, Rem = 2.278e-10, Z = 0.000918027247018   [8s]
+   sigma = 0.0001: |g_M - g_32| = M = 2: 5.3e-02, M = 3: 1.2e-03, M = 4: 1.7e-05, M = 5: 2.3e-07, M = 8: 8.9e-16, M = 16: 0.0e+00, M = 32: 0.0e+00
+      Lemma G1, M =  2: theta = 0.999978, c_min = 0.01443, T_0 = 5.03e-02 (c_min/2 = 7.22e-03), T_1 = 1.39e-01;  beta_J = 7.1e+00 (J_M = 0.0552), |Gamma - Gamma_M| <= 3.2e+01, |Rem - Rem_M| <= 3.7e+01;  |g - g_M| <= inf [T_0 >= c_min/2]  (observed |g_M - g_32| = 5.3e-02)
+      Lemma G1, M =  3: theta = 0.999978, c_min = 0.01443, T_0 = 2.67e-03 (c_min/2 = 7.22e-03), T_1 = 9.74e-03;  beta_J = 1.1e+00 (J_M = 0.0531), |Gamma - Gamma_M| <= 5.2e+00, |Rem - Rem_M| <= 5.5e+00;  |g - g_M| <= inf [J_M <= beta_J]  (observed |g_M - g_32| = 1.2e-03)
+      Lemma G1, M =  4: theta = 0.999978, c_min = 0.01443, T_0 = 6.28e-05 (c_min/2 = 7.22e-03), T_1 = 2.85e-04;  beta_J = 2.8e-03 (J_M = 0.0531), |Gamma - Gamma_M| <= 1.3e-02, |Rem - Rem_M| <= 7.8e-03;  |g - g_M| <= 4.1e+03  (observed |g_M - g_32| = 1.7e-05)
+      Lemma G1, M =  5: theta = 0.999978, c_min = 0.01443, T_0 = 6.49e-07 (c_min/2 = 7.22e-03), T_1 = 3.53e-06;  beta_J = 2.9e-05 (J_M = 0.0531), |Gamma - Gamma_M| <= 1.3e-04, |Rem - Rem_M| <= 6.9e-05;  |g - g_M| <= 3.8e+01  (observed |g_M - g_32| = 2.3e-07)
+      Lemma G1, M =  8: theta = 0.999978, c_min = 0.01443, T_0 = 4.98e-15 (c_min/2 = 7.22e-03), T_1 = 4.06e-14;  beta_J = 3.2e-13 (J_M = 0.0531), |Gamma - Gamma_M| <= 1.5e-12, |Rem - Rem_M| <= 7.9e-13;  |g - g_M| <= 4.3e-07  (observed |g_M - g_32| = 8.9e-16)
+      Lemma G1, M = 16: theta = 0.999978, c_min = 0.01443, T_0 = 1.56e-52 (c_min/2 = 7.22e-03), T_1 = 2.41e-51;  beta_J = 1.8e-50 (J_M = 0.0531), |Gamma - Gamma_M| <= 8.5e-50, |Rem - Rem_M| <= 4.7e-50;  |g - g_M| <= 2.5e-44  (observed |g_M - g_32| = 0.0e+00)
+      Lemma G1, M = 32: theta = 0.999978, c_min = 0.01443, T_0 = 8.98e-197 (c_min/2 = 7.22e-03), T_1 = 2.69e-195;  beta_J = 2.0e-194 (J_M = 0.0531), |Gamma - Gamma_M| <= 9.3e-194, |Rem - Rem_M| <= 5.2e-194;  |g - g_M| <= 2.7e-188  (observed |g_M - g_32| = 0.0e+00)
+Monte Carlo: 2 seeds x 2 blocks of 250000 samples per sigma (truncation M = 8, which is the positive state up to the bound above)
+   sigma = 0.001: g = 2.64458 +- 0.00678 (bias of the ratio estimator 1.4e-05);  numerator 0.000142 +- 0.000001, denominator 0.000054 +- 0.000000;  norm - 1 = 2.0e-04;  Rem/Gamma = 2.5e-04   [13s]
+      the 2 seeds: 2.6486 2.6406;  their standard deviation 0.00565, against 0.00869 from the blocks of one seed;  chi^2 = 4.3 on 1 degrees of freedom
+      samples: 5e+05: 2.64859 +- 0.00195;  1e+06: 2.64458 +- 0.00678
+      smallest g found over Gaussian states 2.7833 (Proposition D1(iii): 2.7833);  ratio 0.9502 +- 0.0024;  min varrho/Z on the nodes 1.4e-10
+the positive comb state is BELOW the smallest Gaussian value at every sigma, by more than 5 standard errors
+COMB POSITIVE STATE TEST PASS

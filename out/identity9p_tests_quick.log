@@ -1,0 +1,21 @@
+Part A: smooth psi, well-conditioned mixtures (covariance eigenvalues in [0.4, 1.2] + sigma^2), Gauss-Hermite quadrature of orders 18 and 24; |left - right| / (sum of absolute integrands)
+   correct version: largest relative difference 8.5e-06 over 18 cases
+   W-a (st_{w_e} on the right): smallest relative difference for u != e  7.63e-03;  for u = e (same formula) largest 8.5e-06
+   W-b (d_e psi on the left):    smallest relative difference for u != e  7.75e-03;  for u = e (same formula) largest 8.5e-06
+   W-c (psi depends on p):       smallest relative difference              4.94e-04
+      state 0, sigma = 0.30, u = e        correct 1.2e-06 (lower order 1.7e-05);  W-a 0.000  W-b 0.000  W-c 0.006
+      state 0, sigma = 0.30, u perp e     correct 3.3e-07 (lower order 4.1e-07);  W-a 0.328  W-b 0.422  W-c 0.000
+      state 0, sigma = 0.30, u at 50 deg  correct 9.3e-07 (lower order 9.0e-06);  W-a 0.267  W-b 0.332  W-c 0.004
+      state 0, sigma = 0.05, u = e        correct 3.8e-08 (lower order 3.6e-07);  W-a 0.000  W-b 0.000  W-c 0.027
+      state 0, sigma = 0.05, u perp e     correct 8.6e-08 (lower order 6.2e-07);  W-a 0.278  W-b 0.261  W-c 0.035
+      state 0, sigma = 0.05, u at 50 deg  correct 2.0e-08 (lower order 8.5e-08);  W-a 0.043  W-b 0.043  W-c 0.038
+   median of the correct version: 1.7e-07 at the higher order, 5.7e-07 at the lower order (the residual is quadrature error: it decreases with the order: True)
+Part B: the cut-off weight psi_r = (u.x) chi(rho/r) with a random At, randomized QMC (8 scrambles of 32768 points per component)
+   state 0, sigma = 0.30, u = e        difference / standard error: correct 0.66 (relative 5.2e-04);  W-a 0.7  W-b 0.7
+   state 0, sigma = 0.30, u perp e     difference / standard error: correct 1.69 (relative 1.2e-03);  W-a 14.6  W-b 27.5
+   state 0, sigma = 0.30, u at 50 deg  difference / standard error: correct 2.07 (relative 1.6e-03);  W-a 13.6  W-b 20.6
+   state 1, sigma = 0.05, u = e        difference / standard error: correct 0.53 (relative 2.3e-04);  W-a 0.5  W-b 0.5
+   state 1, sigma = 0.05, u perp e     difference / standard error: correct 1.33 (relative 4.2e-04);  W-a 111.0  W-b 292.3
+   state 1, sigma = 0.05, u at 50 deg  difference / standard error: correct 1.63 (relative 9.3e-04);  W-a 166.9  W-b 335.8
+   largest |difference| / standard error of the correct version: 2.07;  smallest for W-a, W-b (u != e): 13.6, 20.6
+IDENTITY 9-PRIME TESTS PASS

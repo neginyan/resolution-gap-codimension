@@ -1,0 +1,7 @@
+self-test: polynomial forms of Phi and of the split against potentials.py, largest difference 1.1e-13
+d = 2: phi_1 >= 0.150 min{|q|^2, 1} on the cell: CERTIFIED  (188 boxes, deepest level 6, 0 s)
+d = 3: phi_1 >= 0.082 min{|q|^2, 1} on the cell: CERTIFIED  (1216 boxes, deepest level 5, 0 s)
+power check: target 0.1535 in d = 2 -> not certified, as it must be (234 boxes)
+power check: target 0.0838 in d = 3 -> not certified, as it must be (1278 boxes)
+W-5: at q = (0, 1): phi_1 = 0.15323256 < 0.155 ;  at q = (0, 0, 1): phi_1 = 0.083581399 < 0.085  -> the larger targets are false
+CERTIFICATE c0 (float intervals) PASS

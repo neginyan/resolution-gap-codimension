@@ -1,0 +1,72 @@
+nd2: delta_2 = 0.7000, T_4 = 0.900, m_max = 2.236;  eps = 0.02: r_eps = 0.1231;  |Hess phi_1(0)/2 - A| = 1.7e-06;  A_11 = 1.1000, 1/(A^-1)_11 = 0.8000, lam_min = 0.2000
+   L_eps: min phi1/((1-eps) x.A x)                                                          1.0102
+   upper: max phi1/(x.A x)                                                                  1.0000
+   E-1 (a): max psi^2 (1-eps) a_e / phi1                                                    0.9802
+   E-1 (b): min (1 - d psi)                                                                 0.0000
+   E-1 (b): max (1 - d psi) (1-eps) r^2/(c_o phi1)                                          0.9628
+   E-1 (b): max (1 - d psi)/c_s                                                             0.9905
+   algebra: max (l.x)^2 a_e / rho^2  (= 1, Cauchy-Schwarz)                                  1.0000
+   algebra W-2 [wrong]: max (e.x)^2 a_e / rho^2  (= a_e (A^-1)_11)                          1.3750
+   algebra W-3 [wrong]: max (l.x)^2 lam_max / rho^2  (= lam_max / a_e)                      1.0909
+   W-2 [wrong]: max (e.x)^2 chi^2 (1-eps) a_e / phi1                                        1.3480
+   plain weight with (A^-1)_11: max psi^2 (1-eps) / ((A^-1)_11 phi1)                        0.9803
+   plain weight: min (1 - d psi)                                                            -0.0233
+   W-3 [wrong]: max psi^2 (1-eps) lam_max / phi1                                            1.0694
+   W-1 (cut-off by A^-1): max psi^2 (1-eps) a_e / phi1  (statement (a))                     0.9810
+   W-1 [wrong] (cut-off by A^-1): max (1 - d psi) (1-eps) r^2/(c_o phi1)  (statement (b))   1.3877
+   W-1 (cut-off by A^-1): min (1 - d psi)                                                   -0.0570
+nd3: delta_2 = 0.5419, T_4 = 1.800, m_max = 2.449;  eps = 0.02: r_eps = 0.0772;  |Hess phi_1(0)/2 - A| = 1.0e-06;  A_11 = 0.8000, 1/(A^-1)_11 = 0.6773, lam_min = 0.0724
+   L_eps: min phi1/((1-eps) x.A x)                                                          1.0148
+   upper: max phi1/(x.A x)                                                                  1.0000
+   E-1 (a): max psi^2 (1-eps) a_e / phi1                                                    0.9798
+   E-1 (b): min (1 - d psi)                                                                 0.0000
+   E-1 (b): max (1 - d psi) (1-eps) r^2/(c_o phi1)                                          0.9613
+   E-1 (b): max (1 - d psi)/c_s                                                             0.9898
+   algebra: max (l.x)^2 a_e / rho^2  (= 1, Cauchy-Schwarz)                                  1.0000
+   algebra W-2 [wrong]: max (e.x)^2 a_e / rho^2  (= a_e (A^-1)_11)                          1.1812
+   algebra W-3 [wrong]: max (l.x)^2 lam_max / rho^2  (= lam_max / a_e)                      1.1098
+   W-2 [wrong]: max (e.x)^2 chi^2 (1-eps) a_e / phi1                                        1.1576
+   plain weight with (A^-1)_11: max psi^2 (1-eps) / ((A^-1)_11 phi1)                        0.9800
+   plain weight: min (1 - d psi)                                                            -0.0054
+   W-3 [wrong]: max psi^2 (1-eps) lam_max / phi1                                            1.0875
+   W-1 (cut-off by A^-1): max psi^2 (1-eps) a_e / phi1  (statement (a))                     0.9803
+   W-1 [wrong] (cut-off by A^-1): max (1 - d psi) (1-eps) r^2/(c_o phi1)  (statement (b))   2.7432
+   W-1 (cut-off by A^-1): min (1 - d psi)                                                   -0.0236
+iso2: delta_2 = 0.6667, T_4 = 0.667, m_max = 1.414;  eps = 0.02: r_eps = 0.1404;  |Hess phi_1(0)/2 - A| = 1.7e-07;  A_11 = 0.5000, 1/(A^-1)_11 = 0.5000, lam_min = 0.1667
+   L_eps: min phi1/((1-eps) x.A x)                                                          1.0156
+   upper: max phi1/(x.A x)                                                                  1.0000
+   E-1 (a): max psi^2 (1-eps) a_e / phi1                                                    0.9801
+   E-1 (b): min (1 - d psi)                                                                 0.0000
+   E-1 (b): max (1 - d psi) (1-eps) r^2/(c_o phi1)                                          0.9625
+   E-1 (b): max (1 - d psi)/c_s                                                             0.9905
+   algebra: max (l.x)^2 a_e / rho^2  (= 1, Cauchy-Schwarz)                                  1.0000
+   algebra W-2 [wrong]: max (e.x)^2 a_e / rho^2  (= a_e (A^-1)_11)                          1.0000
+   algebra W-3 [wrong]: max (l.x)^2 lam_max / rho^2  (= lam_max / a_e)                      1.0000
+   W-2 [wrong]: max (e.x)^2 chi^2 (1-eps) a_e / phi1                                        0.9801
+   plain weight with (A^-1)_11: max psi^2 (1-eps) / ((A^-1)_11 phi1)                        0.9801
+   plain weight: min (1 - d psi)                                                            0.0000
+   W-3 [wrong]: max psi^2 (1-eps) lam_max / phi1                                            0.9801
+   W-1 (cut-off by A^-1): max psi^2 (1-eps) a_e / phi1  (statement (a))                     0.9804
+   W-1 [wrong] (cut-off by A^-1): max (1 - d psi) (1-eps) r^2/(c_o phi1)  (statement (b))   0.6508
+   W-1 (cut-off by A^-1): min (1 - d psi)                                                   0.0000
+nd2: 12 Gaussian-mixture states, radii up to rbar = 0.0607; largest ratios (left side / right side):
+   E-3 (i)  E[(1 - d psi) st_p^2] / bound                     0.3683
+   E-3 (ii) S_psi / S*_eta                                    0.7155
+   W-4 [wrong] S_psi / (0.6 S*_eta)                           1.1925
+   W-5 [wrong] S_psi / S*_eta with 1/lam_max for 1/a_e        0.7806
+   E-3 (iii) m_psi / (r^2 P(ellipsoid)/a_e)                   0.2759
+   E-3 P(ellipsoid)/P(ball r/sqrt(lam_min))                   1.0000
+   E-4 (core) / bound                                         0.0061
+   E-4 identity, |LHS - RHS| / (|LHS| + |RHS|)_abs            0.0829
+   E-4 identity of Proposition B5 with the tilted weight on smooth mixtures, |LHS - RHS| / sum of absolute integrands, largest over 4 states: 1.1e-02 (4096 samples per component), 1.3e-03 (32768)
+nd3: 12 Gaussian-mixture states, radii up to rbar = 0.0209; largest ratios (left side / right side):
+   E-3 (i)  E[(1 - d psi) st_p^2] / bound                     0.2540
+   E-3 (ii) S_psi / S*_eta                                    0.6415
+   W-4 [wrong] S_psi / (0.6 S*_eta)                           1.0692
+   W-5 [wrong] S_psi / S*_eta with 1/lam_max for 1/a_e        0.7120
+   E-3 (iii) m_psi / (r^2 P(ellipsoid)/a_e)                   0.2706
+   E-3 P(ellipsoid)/P(ball r/sqrt(lam_min))                   1.0000
+   E-4 (core) / bound                                         0.0169
+   E-4 identity, |LHS - RHS| / (|LHS| + |RHS|)_abs            0.0656
+   E-4 identity of Proposition B5 with the tilted weight on smooth mixtures, |LHS - RHS| / sum of absolute integrands, largest over 4 states: 5.8e-02 (4096 samples per component), 3.0e-03 (32768)
+ELLIPSOID TESTS PASS

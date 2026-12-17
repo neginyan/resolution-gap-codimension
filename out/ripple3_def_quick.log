@@ -1,0 +1,8 @@
+ripple state in three degrees of freedom on niso3: main term Gamma/(sigma J) from the definition against the bound; wrong versions W-a, W-b, W-c
+  design A, sigma = 0.0001: Gamma/(sigma J) = 27.6602 (seeds differ by nan), g = 27.6601;  bound 40.8048 (ratio 0.6779; limit G = 40.7741);  W-a 24.6550  W-b 41.3528  W-c 40.1212;  min rho = 1.5e-04
+  design D, sigma = 0.0001: Gamma/(sigma J) = 73.2632 (seeds differ by nan), g = 73.2630;  bound 82.3170 (ratio 0.8900; limit G = 82.0788);  W-a 47.7000  W-b 83.1863  W-c 82.2188;  min rho = 1.6e-05
+  design F, sigma = 0.0001: Gamma/(sigma J) = 93.9839 (seeds differ by nan), g = 93.9846;  bound 102.8640 (ratio 0.9137; limit G = 102.0888);  W-a 63.7100  W-b 102.7238  W-c 102.8133;  min rho = 2.4e-06
+  design G, sigma = 0.0001: Gamma/(sigma J) = 232.2077 (seeds differ by nan), g = 232.2079;  bound 272.5286 (ratio 0.8520; limit G = 271.8453);  W-a 153.6443  W-b 121.4314  W-c 272.4178;  min rho = 9.8e-06
+  design H, sigma = 0.0001: Gamma/(sigma J) = 18.1687 (seeds differ by nan), g = 18.1687;  bound 46.6571 (ratio 0.3894; limit G = 46.6514);  W-a 46.6571  W-b 46.6549  W-c 13.4748;  min rho = 4.5e-06
+the bound holds on every row: True;  wrong versions detected (true value above the wrong bound on some row): {'Wa': True, 'Wb': True, 'Wc': True}
+RIPPLE3 DEFINITION TEST PASS

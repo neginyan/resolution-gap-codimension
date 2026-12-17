@@ -1,0 +1,8 @@
+potential niso3: A = (1/2) diag(1, 0.8, 0.8), Gaussian constant tr sqrt(2A) = 2.7889
+design (teeth of width 0.1 sigma): ell = 6.930, beta = (2.310, 2.583), n = 1, c_b = 0.0600, gam_0 = 2.837, gam = [5.51, 16.52, 49.56, 148.68, 446.04, 1338.11], w = [1.0, 0.279, 0.078, 0.022, 0.006, 0.002]   [5s]
+formal functional: G = 2.5903  (envelope 1.1941 + transition 0.1012 + strain 1.2950);  min bg = 0.0e+00, lam at the centre = 1.000000;  ratio to the Gaussian constant 0.9288
+   the same teeth without the background (c_b = 0): formal G = 2.8527  (Gaussian constant / sqrt(I(1)) = 2.8323: the teeth of this comb carry I(1) = 0.9695 of the full information)
+   sigma = 0.001, seed 1: g = 2.6510, Gamma/(sigma J) = 2.6513, remainder/Gamma = -1.0e-04, norm - 1 = 1.9e-04, min rho = 6.2e-10   [16 terms, 400000 samples, 5s]
+sigma = 0.001: g from the definition 2.6510 (difference of the two seeds nan);  formal value 2.5903;  Gaussian states: Proposition D1(iii) 2.7833, numerical optimum over all Gaussians 2.7833;  ratio g/Gaussian = 0.9525
+the comb state with background is BELOW the best Gaussian state at every sigma tested
+COMB STATE TEST DONE

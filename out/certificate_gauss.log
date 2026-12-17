@@ -1,0 +1,13 @@
+d = 3  sigma = 1e-2   g in [1.92936247437, 1.92936247437]   bound of the proposition in [2.44045625635, 2.44045625635]   implementations agree: True   g <= bound: True
+d = 3  sigma = 1e-4   g in [1.9484403142, 1.9484403142]   bound of the proposition in [1.95355225847, 1.95355225847]   implementations agree: True   g <= bound: True
+d = 3  sigma = 1e-8   g in [1.94863438117, 1.94863438117]   bound of the proposition in [1.94863489236, 1.94863489236]   implementations agree: True   g <= bound: True
+d = 3  sigma = 1e-12  g in [1.94863440058, 1.94863440058]   bound of the proposition in [1.94863440063, 1.94863440063]   implementations agree: True   g <= bound: True
+d = 3  sigma = 1e-20  g in [1.94863440058, 1.94863440058]   bound of the proposition in [1.94863440058, 1.94863440058]   implementations agree: True   g <= bound: True
+d = 3  limit sum_i sqrt(2 a_i) in [1.94863440057831, 1.94863440057831]   (decimal: [1.948634400578314, 1.948634400578314])
+d = 2  sigma = 1e-2   g in [1.56587002856, 1.56587002856]   bound of the proposition in [1.74091624669, 1.74091624669]   implementations agree: True   g <= bound: True
+d = 2  sigma = 1e-4   g in [1.57723488903, 1.57723488903]   bound of the proposition in [1.57898568125, 1.57898568125]   implementations agree: True   g <= bound: True
+d = 2  sigma = 1e-8   g in [1.57735025765, 1.57735025765]   bound of the proposition in [1.57735043273, 1.57735043273]   implementations agree: True   g <= bound: True
+d = 2  sigma = 1e-12  g in [1.57735026919, 1.57735026919]   bound of the proposition in [1.57735026921, 1.57735026921]   implementations agree: True   g <= bound: True
+d = 2  sigma = 1e-20  g in [1.57735026919, 1.57735026919]   bound of the proposition in [1.57735026919, 1.57735026919]   implementations agree: True   g <= bound: True
+d = 2  limit sum_i sqrt(2 a_i) in [1.57735026918963, 1.57735026918963]   (decimal: [1.577350269189625, 1.577350269189625])
+CERTIFICATE single Gaussian PASS

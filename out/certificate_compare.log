@@ -1,0 +1,35 @@
+kappa4             upper ends agree to 2.8e-60 (relative)  overlap
+kappa4_ln4         upper ends agree to 2.8e-60 (relative)  overlap
+S_a                upper ends agree to 1.6e-62 (relative)  overlap
+c_Lam              upper ends agree to 4.2e-60 (relative)  overlap
+Lam1               upper ends agree to 4.2e-60 (relative)  overlap
+x1                 upper ends agree to 2.2e-61 (relative)  overlap
+x2                 upper ends agree to 2.7e-61 (relative)  overlap
+y1                 upper ends agree to 1.7e-60 (relative)  overlap
+y2                 upper ends agree to 1.8e-60 (relative)  overlap
+calE               upper ends agree to 5.2e-61 (relative)  overlap
+epsbar             upper ends agree to 1.7e-60 (relative)  overlap
+Sbar               upper ends agree to 4.8e-61 (relative)  overlap
+Cbar               upper ends agree to 1.6e-60 (relative)  overlap
+Meps               upper ends agree to 2.6e-60 (relative)  overlap
+rho_c              upper ends agree to 1.2e-61 (relative)  overlap
+rho_1              upper ends agree to 1.6e-61 (relative)  overlap
+q4                 upper ends agree to 2.1e-60 (relative)  overlap
+vartheta           upper ends agree to 4.2e-60 (relative)  overlap
+ln_ebar            upper ends agree to 3.7e-60 (relative)  overlap
+Hstar              upper ends agree to 1.2e-60 (relative)  overlap
+one_plus_eta       upper ends agree to 1.2e-60 (relative)  overlap
+C_perp             upper ends agree to 7.7e-61 (relative)  overlap
+C_a                upper ends agree to 5.4e-61 (relative)  overlap
+C_b                upper ends agree to 7.7e-61 (relative)  overlap
+mu8                upper ends agree to 4.3e-61 (relative)  overlap
+delta              upper ends agree to 1.3e-60 (relative)  overlap
+C                  upper ends agree to 1.3e-60 (relative)  overlap
+Cpp                upper ends agree to 1.2e-60 (relative)  overlap
+theta0             upper ends agree to 4.8e-62 (relative)  overlap
+bound_at_sigma0    upper ends agree to 3.2e-60 (relative)  overlap
+M1                 30 agree
+conditions (mpmath): 17 checked, all hold
+conditions (decimal): 17 checked, all hold
+certified:  inf g <= C / sqrt(ln ln(1/sigma) - C")  for 0 < sigma <= 1e-20,  with C <= 1.781496 <= 1.782 and C" <= 2.821358 <= 2.822   (zeta = 1, L0 = 3, P = 30, rho0 = 400)
+CERTIFICATES AGREE

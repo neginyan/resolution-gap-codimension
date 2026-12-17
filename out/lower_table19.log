@@ -1,0 +1,52 @@
+examples: lower constants with the round weight, the tilted weight along e_1 and the weight along the top eigenvector; upper constant (proved); ratios
+   pendulum  k=1  A_11 = 0.5000, lam_max = 0.5000:  lower 0.1768 (round) -> 0.2500 (along e_1) -> 0.2500 (top eigenvector);  upper 0.7071;  ratio 4.00 -> 2.83 -> 2.83   
+   iso2      k=2  A_11 = 0.5000, lam_max = 0.5000:  lower 0.1021 (round) -> 0.2500 (along e_1) -> 0.2500 (top eigenvector);  upper 0.7887;  ratio 7.73 -> 3.15 -> 3.15   
+             k = 2 ratio 2(sqrt lam_1 + sqrt lam_2)/sqrt(nu lam_max) = 3.1547  (<= 4/sqrt(nu) = 4)
+   V_nd2     k=2  A_11 = 1.1000, lam_max = 1.2000:  lower 0.1118 (round) -> 0.3708 (along e_1) -> 0.3873 (top eigenvector);  upper 1.0908;  ratio 9.76 -> 2.94 -> 2.82   
+             k = 2 ratio 2(sqrt lam_1 + sqrt lam_2)/sqrt(nu lam_max) = 2.8165  (<= 4/sqrt(nu) = 4)
+   V_soft2   k=2  A_11 = 1.3000, lam_max = 3.6000:  lower 0.2850 (round) -> 0.4031 (along e_1) -> 0.6708 (top eigenvector);  upper 2.1479;  ratio 7.54 -> 5.33 -> 3.20   
+             k = 2 ratio 2(sqrt lam_1 + sqrt lam_2)/sqrt(nu lam_max) = 3.2019  (<= 4/sqrt(nu) = 4)
+   iso3      k=3  A_11 = 0.5000, lam_max = 0.5000:  lower 0.0449 (round) -> 0.0520 (along e_1) -> 0.0520 (top eigenvector);  upper 1.9486;  ratio 43.37 -> 37.48 -> 37.48   c_A 0.0449, c_B(A_11) 0.0520, c_B(lam_max) 0.0520;  with the Hardy constant (1+sqrt b)^2 of Lemma A4: 0.0522 (ratio 37.34)
+   V_nd3     k=3  A_11 = 0.8000, lam_max = 0.8879:  lower 0.0401 (round) -> 0.0658 (along e_1) -> 0.0693 (top eigenvector);  upper 2.4743;  ratio 61.71 -> 37.63 -> 35.72   c_A 0.0401, c_B(A_11) 0.0658, c_B(lam_max) 0.0693;  with the Hardy constant (1+sqrt b)^2 of Lemma A4: 0.0695 (ratio 35.60)
+disc (1, eps, eps): e_1 stiff, one maximum: eps, c_A, c_B(A_11), c_B(lam_max), Gaussian, G, ratio with c_B(A_11) -> with c_B(lam_max)
+   1e-0    5.30e-01   8.56e-02   0.0856   4.2426   20.7836   8 -> 8
+   1e-2    5.30e-02   7.57e-02   0.0757   1.6971   5.6821   22.4 -> 22.4
+   1e-4    5.30e-03   7.13e-02   0.0713   1.4425   2.0846   20.2 -> 20.2
+   1e-8    5.30e-05   6.45e-02   0.0645   1.4145   0.6030   9.35 -> 9.35
+   1e-12   5.30e-07   5.94e-02   0.0594   1.4142   0.3458   5.82 -> 5.82
+   1e-20   5.30e-11   5.23e-02   0.0523   1.4142   0.2083   3.98 -> 3.98
+   1e-60   5.30e-31   3.60e-02   0.0360   1.4142            39.2 -> 39.2
+   1e-150  5.30e-76   2.44e-02   0.0244   1.4142            58 -> 58
+   1e-290  5.30e-146   1.80e-02   0.0180   1.4142            78.7 -> 78.7
+disc (eps, eps, 1): e_1 soft, one maximum: eps, c_A, c_B(A_11), c_B(lam_max), Gaussian, G, ratio with c_B(A_11) -> with c_B(lam_max)
+   1e-0    5.30e-01   8.56e-02   0.0856   4.2426   20.7836   8 -> 8
+   1e-2    5.30e-02   7.57e-03   0.0757   1.6971   5.6821   32 -> 22.4
+   1e-4    5.30e-03   7.13e-04   0.0713   1.4425   2.0846   272 -> 20.2
+   1e-8    5.30e-05   6.45e-06   0.0645   1.4145   0.6030   1.14e+04 -> 9.35
+   1e-12   5.30e-07   5.94e-08   0.0594   1.4142   0.3458   6.52e+05 -> 5.82
+   1e-20   5.30e-11   5.23e-12   0.0523   1.4142   0.2083   3.93e+09 -> 3.98
+   1e-60   5.30e-31   3.60e-32   0.0360   1.4142            2.67e+30 -> 39.2
+   1e-150  5.30e-76   2.44e-77   0.0244   1.4142            2.67e+75 -> 58
+   1e-290  5.30e-146   1.80e-147   0.0180   1.4142            2.67e+145 -> 78.7
+rod (1, eps, 1): e_1 stiff, one maximum: eps, c_A, c_B(A_11), c_B(lam_max), Gaussian, G, ratio with c_B(A_11) -> with c_B(lam_max)
+   1e-0    5.30e-01   8.56e-02   0.0856   4.2426            8 -> 8
+   1e-2    5.30e-02   8.11e-02   0.0811   2.9698   11.9809   36.6 -> 36.6
+   1e-4    5.30e-03   8.08e-02   0.0808   2.8426   8.6137   35.2 -> 35.2
+   1e-8    5.30e-05   8.03e-02   0.0803   2.8286   6.3555   35.2 -> 35.2
+   1e-12   5.30e-07   7.99e-02   0.0799   2.8284   5.4422   35.4 -> 35.4
+   1e-20   5.30e-11   7.93e-02   0.0793   2.8284   4.4023   35.7 -> 35.7
+   1e-60   5.30e-31   7.75e-02   0.0775   2.8284   2.9342   36.5 -> 36.5
+   1e-150  5.30e-76   7.57e-02   0.0757   2.8284   2.1663   28.6 -> 28.6
+   1e-290  5.30e-146   7.44e-02   0.0744   2.8284   1.7916   24.1 -> 24.1
+rod (eps, 1, 1): e_1 soft, one maximum: eps, c_A, c_B(A_11), c_B(lam_max), Gaussian, G, ratio with c_B(A_11) -> with c_B(lam_max)
+   1e-0    5.30e-01   8.56e-02   0.0856   4.2426            8 -> 8
+   1e-2    5.30e-02   8.11e-03   0.0811   2.9698   11.9809   56 -> 36.6
+   1e-4    5.30e-03   8.08e-04   0.0808   2.8426   8.6137   536 -> 35.2
+   1e-8    5.30e-05   8.03e-06   0.0803   2.8286   6.3555   5.33e+04 -> 35.2
+   1e-12   5.30e-07   7.99e-08   0.0799   2.8284   5.4422   5.33e+06 -> 35.4
+   1e-20   5.30e-11   7.93e-12   0.0793   2.8284   4.4023   5.33e+10 -> 35.7
+   1e-60   5.30e-31   7.75e-32   0.0775   2.8284   2.9342   5.33e+30 -> 36.5
+   1e-150  5.30e-76   7.57e-77   0.0757   2.8284   2.1663   4.08e+75 -> 28.6
+   1e-290  5.30e-146   7.44e-147   0.0744   2.8284   1.7916   3.38e+145 -> 24.1
+limits (Corollary D24): disc ratio 2/sqrt(nu) = 2;  rod (1,1,eps) ratio 2(sqrt l1 + sqrt l2)/sqrt(nu lam_max) = 4;  the same with e_1 soft
+LOWER TABLE 19 DONE

@@ -1,0 +1,99 @@
+{
+ "nd2": {
+  "pointwise": {
+   "L_eps: min phi1/((1-eps) x.A x)": 1.01017310230086,
+   "upper: max phi1/(x.A x)": 0.9999999844140788,
+   "E-1 (a): max psi^2 (1-eps) a_e / phi1": 0.9802557846932027,
+   "E-1 (b): min (1 - d psi)": 0.0,
+   "E-1 (b): max (1 - d psi) (1-eps) r^2/(c_o phi1)": 0.9628410159762045,
+   "E-1 (b): max (1 - d psi)/c_s": 0.9905297999845288,
+   "algebra: max (l.x)^2 a_e / rho^2  (= 1, Cauchy-Schwarz)": 0.9999999986862286,
+   "algebra W-2 [wrong]: max (e.x)^2 a_e / rho^2  (= a_e (A^-1)_11)": 1.3749999999278053,
+   "algebra W-3 [wrong]: max (l.x)^2 lam_max / rho^2  (= lam_max / a_e)": 1.090909089475886,
+   "W-2 [wrong]: max (e.x)^2 chi^2 (1-eps) a_e / phi1": 1.3479652078998305,
+   "plain weight with (A^-1)_11: max psi^2 (1-eps) / ((A^-1)_11 phi1)": 0.9803383330180585,
+   "plain weight: min (1 - d psi)": -0.023386744289507266,
+   "W-3 [wrong]: max psi^2 (1-eps) lam_max / phi1": 1.0693699469380393,
+   "W-1 (cut-off by A^-1): max psi^2 (1-eps) a_e / phi1  (statement (a))": 0.9809622916346077,
+   "W-1 [wrong] (cut-off by A^-1): max (1 - d psi) (1-eps) r^2/(c_o phi1)  (statement (b))": 1.38771700734838,
+   "W-1 (cut-off by A^-1): min (1 - d psi)": -0.05709400539135023,
+   "r_eps": 0.12309149097933272,
+   "r": 0.05504818825631803
+  },
+  "errH": 1.6809325853461843e-06
+ },
+ "nd3": {
+  "pointwise": {
+   "L_eps: min phi1/((1-eps) x.A x)": 1.0148299489264792,
+   "upper: max phi1/(x.A x)": 0.9999994830473332,
+   "E-1 (a): max psi^2 (1-eps) a_e / phi1": 0.979993228726659,
+   "E-1 (b): min (1 - d psi)": 0.0,
+   "E-1 (b): max (1 - d psi) (1-eps) r^2/(c_o phi1)": 0.9616504943920142,
+   "E-1 (b): max (1 - d psi)/c_s": 0.9903768120026819,
+   "algebra: max (l.x)^2 a_e / rho^2  (= 1, Cauchy-Schwarz)": 0.9999979701379079,
+   "algebra W-2 [wrong]: max (e.x)^2 a_e / rho^2  (= a_e (A^-1)_11)": 1.1812068410830325,
+   "algebra W-3 [wrong]: max (l.x)^2 lam_max / rho^2  (= lam_max / a_e)": 1.109838735680128,
+   "W-2 [wrong]: max (e.x)^2 chi^2 (1-eps) a_e / phi1": 1.1575559387324126,
+   "plain weight with (A^-1)_11: max psi^2 (1-eps) / ((A^-1)_11 phi1)": 0.9799763344950537,
+   "plain weight: min (1 - d psi)": -0.005736558960798055,
+   "W-3 [wrong]: max psi^2 (1-eps) lam_max / phi1": 1.0876366536974948,
+   "W-1 (cut-off by A^-1): max psi^2 (1-eps) a_e / phi1  (statement (a))": 0.9803195274602786,
+   "W-1 [wrong] (cut-off by A^-1): max (1 - d psi) (1-eps) r^2/(c_o phi1)  (statement (b))": 2.7899731251914552,
+   "W-1 (cut-off by A^-1): min (1 - d psi)": -0.02453629009655023,
+   "r_eps": 0.07721488746315354,
+   "r": 0.020776965295784208
+  },
+  "errH": 9.956981046332913e-07
+ },
+ "iso2": {
+  "pointwise": {
+   "L_eps: min phi1/((1-eps) x.A x)": 1.0156026695184728,
+   "upper: max phi1/(x.A x)": 1.0000000170230259,
+   "E-1 (a): max psi^2 (1-eps) a_e / phi1": 0.9801305717970631,
+   "E-1 (b): min (1 - d psi)": 0.0,
+   "E-1 (b): max (1 - d psi) (1-eps) r^2/(c_o phi1)": 0.9625792260192252,
+   "E-1 (b): max (1 - d psi)/c_s": 0.9905361519917143,
+   "algebra: max (l.x)^2 a_e / rho^2  (= 1, Cauchy-Schwarz)": 0.9999999999832784,
+   "algebra W-2 [wrong]: max (e.x)^2 a_e / rho^2  (= a_e (A^-1)_11)": 0.9999999999832784,
+   "algebra W-3 [wrong]: max (l.x)^2 lam_max / rho^2  (= lam_max / a_e)": 0.9999999999832784,
+   "W-2 [wrong]: max (e.x)^2 chi^2 (1-eps) a_e / phi1": 0.9801305717970631,
+   "plain weight with (A^-1)_11: max psi^2 (1-eps) / ((A^-1)_11 phi1)": 0.9801305717970629,
+   "plain weight: min (1 - d psi)": 0.0,
+   "W-3 [wrong]: max psi^2 (1-eps) lam_max / phi1": 0.9801305717970631,
+   "W-1 (cut-off by A^-1): max psi^2 (1-eps) a_e / phi1  (statement (a))": 0.9804018734126106,
+   "W-1 [wrong] (cut-off by A^-1): max (1 - d psi) (1-eps) r^2/(c_o phi1)  (statement (b))": 0.6508152981664146,
+   "W-1 (cut-off by A^-1): min (1 - d psi)": 0.0,
+   "r_eps": 0.1403724812687193,
+   "r": 0.057306825506125286
+  },
+  "errH": 1.6665785368408237e-07
+ },
+ "states_nd2": {
+  "E-3 (i)  E[(1 - d psi) st_p^2] / bound": 0.38630738907106765,
+  "E-3 (ii) S_psi / S*_eta": 0.710987184812335,
+  "W-4 [wrong] S_psi / (0.6 S*_eta)": 1.1849786413538919,
+  "W-5 [wrong] S_psi / S*_eta with 1/lam_max for 1/a_e": 0.7756223834316383,
+  "E-3 (iii) m_psi / (r^2 P(ellipsoid)/a_e)": 0.2739061992154046,
+  "E-3 P(ellipsoid)/P(ball r/sqrt(lam_min))": 1.0,
+  "E-4 (core) / bound": 0.07782378291641577,
+  "E-4 identity, |LHS - RHS| / (|LHS| + |RHS|)_abs": 1.0
+ },
+ "identity_nd2": [
+  0.009843057708635972,
+  0.0026779976423951454
+ ],
+ "states_nd3": {
+  "E-3 (i)  E[(1 - d psi) st_p^2] / bound": 0.3564691087094471,
+  "E-3 (ii) S_psi / S*_eta": 0.6694670503752961,
+  "W-4 [wrong] S_psi / (0.6 S*_eta)": 1.11577841729216,
+  "W-5 [wrong] S_psi / S*_eta with 1/lam_max for 1/a_e": 0.7430019729595624,
+  "E-3 (iii) m_psi / (r^2 P(ellipsoid)/a_e)": 0.28027778506311507,
+  "E-3 P(ellipsoid)/P(ball r/sqrt(lam_min))": 1.0,
+  "E-4 (core) / bound": 0.016885794182710884,
+  "E-4 identity, |LHS - RHS| / (|LHS| + |RHS|)_abs": 1.0
+ },
+ "identity_nd3": [
+  0.06302932071117533,
+  0.003585390984203134
+ ]
+}

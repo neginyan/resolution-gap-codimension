@@ -1,0 +1,13 @@
+P-1  V = cos q2, N = q1-direction (V_N = 0), E = q2-direction:
+     sigma=0.1    normal system, own normalization: g_N = 0.0980;   the same normal part in the full system: g >= 5.1  (1/(2 sigma) = 5.0)
+     sigma=0.01   normal system, own normalization: g_N = 0.0100;   the same normal part in the full system: g >= 50.0  (1/(2 sigma) = 50.0)
+     sigma=0.001  normal system, own normalization: g_N = 0.0010;   the same normal part in the full system: g >= 500.0  (1/(2 sigma) = 500.0)
+     -> inf over the normal system (own kappa_max = 1/2) tends to 0, while the products have g ~ 1/(2 sigma): the conclusion of Lemma E4 fails without (P)
+P-2  correct split (N = q2, E = q1), 100 Gaussian states: largest relative error of Lemma E4 = 9.9e-16
+L-1  states with a fixed position (L = 0):
+     closed form (Gaussian momenta, any mean position): largest |sigma g - 1| = 0.0e+00
+     Monte Carlo, sigma=0.3: g = 3.3367 +- 0.0027  (1/sigma = 3.3333, z = +1.23)
+     Monte Carlo, sigma=0.1: g = 10.0037 +- 0.0466  (1/sigma = 10.0000, z = +0.08)
+L-2  Proposition D1, d = 3 example: Var q_i <= pi^2 for sigma <= 2.1042 = pi^2/sqrt(22) (variances (sigma^3 + sigma sqrt(8/a1))/2 and sigma sqrt(2/a_i))
+     Theorem D10 state: Var q <= L0^2 (1 + ebar)/(1 - ebar) <= L^2 (by its conditions); state of the one-degree-of-freedom paper: Var <= L^2 by its Theorem 8 (i)
+HYPOTHESIS TESTS PASS

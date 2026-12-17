@@ -1,0 +1,40 @@
+soft2: u = (0.0000, 1.0000), lam_max = 3.6000, A_11 = 1.3000;  eps = 0.02: r_eps = 0.0105, r = 0.0120
+   (L): min phi1/((1-eps) x.A x)                                                    1.0169
+   (i): min (1 - d_u psi)                                                           0.0000
+   (i): max (1 - d_u psi) (1-eps) r^2 / (c_o phi1)                                  0.9624
+   (i): max (1 - d_u psi) / c_s                                                     0.9905
+   (ii): max psi^2 (1-eps) lam_max / phi1                                           0.9800
+   (ii): max psi^2 lam_max / r^2                                                    0.2918
+   outside: min c_o phi1 / ((1-eps) r^2)                                            5.4573
+   W-d [wrong]: max psi^2 (1-eps) lam_max / phi1  (u at 35 deg, no tilt)            1.5512
+   W-d: expected lam_max u^T A^-1 u                                                 1.5821
+   W-d: min (1 - d psi)                                                             -0.0108
+   W-e [wrong]: max psi^2 (1-eps) 1.2 lam_max / phi1                                1.1760
+nd2: u = (-0.9487, 0.3162), lam_max = 1.2000, A_11 = 1.1000;  eps = 0.02: r_eps = 0.1231, r = 0.0550
+   (L): min phi1/((1-eps) x.A x)                                                    1.0102
+   (i): min (1 - d_u psi)                                                           0.0000
+   (i): max (1 - d_u psi) (1-eps) r^2 / (c_o phi1)                                  0.9631
+   (i): max (1 - d_u psi) / c_s                                                     0.9905
+   (ii): max psi^2 (1-eps) lam_max / phi1                                           0.9804
+   (ii): max psi^2 lam_max / r^2                                                    0.2918
+   outside: min c_o phi1 / ((1-eps) r^2)                                            5.1696
+   W-d [wrong]: max psi^2 (1-eps) lam_max / phi1  (u at 35 deg, no tilt)            2.5945
+   W-d: expected lam_max u^T A^-1 u                                                 2.6449
+   W-d: min (1 - d psi)                                                             -0.1184
+   W-e [wrong]: max psi^2 (1-eps) 1.2 lam_max / phi1                                1.1764
+soft2: 60 states, radii up to rbar = 0.0376; largest ratios (left side / right side):
+   (i)   E[(1 - d_u psi) st_p^2] / bound                                    0.3751
+   (ii)  S_psi / S*_eta  (with 1/lam_max)                                   0.5341
+   (iii) m_psi / (r^2 P(ellipsoid) / lam_max)                               0.2855
+   core  sigma^2 E[d_u psi st_p^2]^2 / (8/(1-tau) A_u S_psi ln)             0.0226
+   W-f [wrong] the same with A_e                                            116.1723
+   identity of Proposition B16 (states with P > 0.01), |L - R| / (|L| + |R|) 0.0279
+nd2: 60 states, radii up to rbar = 0.1567; largest ratios (left side / right side):
+   (i)   E[(1 - d_u psi) st_p^2] / bound                                    0.3888
+   (ii)  S_psi / S*_eta  (with 1/lam_max)                                   0.7270
+   (iii) m_psi / (r^2 P(ellipsoid) / lam_max)                               0.2903
+   core  sigma^2 E[d_u psi st_p^2]^2 / (8/(1-tau) A_u S_psi ln)             0.0300
+   W-f [wrong] the same with A_e                                            0.0347
+   identity of Proposition B16 (states with P > 0.01), |L - R| / (|L| + |R|) 0.0484
+W-f (A_e in place of A_u) broken: {'soft2': True, 'nd2': False}  (for nd2 the eigenvector u is 18 degrees from e_1, so A_e and A_u are close and W-f cannot be told apart)
+THEOREM B17 TESTS PASS
