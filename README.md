@@ -1,12 +1,12 @@
 # resolution-gap-codimension
 
-[![DOI](https://zenodo.org/badge/DOI/<paper concept DOI>.svg)](https://doi.org/<paper concept DOI>)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333806.svg)](https://doi.org/10.5281/zenodo.25333806)
 [![verify](https://github.com/neginyan/resolution-gap-codimension/actions/workflows/verify.yml/badge.svg)](https://github.com/neginyan/resolution-gap-codimension/actions/workflows/verify.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Code and stored outputs for the paper
 
-> Taishi Namba, *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate*, doi:[`<paper concept DOI>`](https://doi.org/<paper concept DOI>).
+> Taishi Namba, *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate*, doi:[`10.5281/zenodo.25333806`](https://doi.org/10.5281/zenodo.25333806).
 
 A Hamiltonian flow with *d* degrees of freedom is observed through an isotropic Gaussian blur of width σ.
 The resolution gap *g* measures how far the critical coarse-graining rate *R* of a state (the rate at which the resolution must widen for the coarse-grained entropy not to decrease) stays below the maximal strain rate of the flow, per unit of resolution.

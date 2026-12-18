@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "Verification code for: The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate"
+authors:
+  - family-names: Namba
+    given-names: Taishi
+    affiliation: "Independent Researcher, Atsugi, Kanagawa, Japan"
+    orcid: "https://orcid.org/0009-0002-7098-970X"
+license: MIT
+repository-code: "https://github.com/neginyan/resolution-gap-codimension"
+doi: "10.5281/zenodo.25333314"
+keywords:
+  - coarse-grained entropy
+  - arrow of time
+  - resolution gap
+  - codimension
+  - Hardy inequality
+  - Fisher information
+  - Hamiltonian flow
+  - interval arithmetic
+preferred-citation:
+  type: article
+  title: "The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate"
+  authors:
+    - family-names: Namba
+      given-names: Taishi
+      affiliation: "Independent Researcher, Atsugi, Kanagawa, Japan"
+      orcid: "https://orcid.org/0009-0002-7098-970X"
+  doi: "10.5281/zenodo.25333806"
+  year: 2026
+  publisher:
+    name: Zenodo
